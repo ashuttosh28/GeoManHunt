@@ -1,0 +1,6056 @@
+[
+  {
+    "id": "AFG",
+    "numericCode": "004",
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Afghan afghani",
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "flag": "🇦🇫",
+    "coordinates": [
+      65,
+      33
+    ],
+    "borders": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ],
+    "area": 652230,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Afghan afghani.",
+      "easy": "The capital city is Kabul."
+    }
+  },
+  {
+    "id": "ALB",
+    "numericCode": "008",
+    "name": "Albania",
+    "capital": "Tirana",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Albanian lek",
+    "languages": [
+      "Albanian"
+    ],
+    "flag": "🇦🇱",
+    "coordinates": [
+      20,
+      41
+    ],
+    "borders": [
+      "MNE",
+      "GRC",
+      "MKD",
+      "UNK"
+    ],
+    "area": 28748,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Albanian lek.",
+      "easy": "The capital city is Tirana."
+    }
+  },
+  {
+    "id": "DZA",
+    "numericCode": "012",
+    "name": "Algeria",
+    "capital": "Algiers",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Algerian dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇩🇿",
+    "coordinates": [
+      3,
+      28
+    ],
+    "borders": [
+      "TUN",
+      "LBY",
+      "NER",
+      "ESH",
+      "MRT",
+      "MLI",
+      "MAR"
+    ],
+    "area": 2381741,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Algerian dinar.",
+      "easy": "The capital city is Algiers."
+    }
+  },
+  {
+    "id": "AND",
+    "numericCode": "020",
+    "name": "Andorra",
+    "capital": "Andorra la Vella",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Catalan"
+    ],
+    "flag": "🇦🇩",
+    "coordinates": [
+      1.5,
+      42.5
+    ],
+    "borders": [
+      "FRA",
+      "ESP"
+    ],
+    "area": 468,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Andorra la Vella."
+    }
+  },
+  {
+    "id": "AGO",
+    "numericCode": "024",
+    "name": "Angola",
+    "capital": "Luanda",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Angolan kwanza",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇦🇴",
+    "coordinates": [
+      18.5,
+      -12.5
+    ],
+    "borders": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ],
+    "area": 1246700,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Angolan kwanza.",
+      "easy": "The capital city is Luanda."
+    }
+  },
+  {
+    "id": "ATG",
+    "numericCode": "028",
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇦🇬",
+    "coordinates": [
+      -61.8,
+      17.05
+    ],
+    "borders": [],
+    "area": 442,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is Saint John's."
+    }
+  },
+  {
+    "id": "ARG",
+    "numericCode": "032",
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Argentine peso",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flag": "🇦🇷",
+    "coordinates": [
+      -64,
+      -34
+    ],
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "area": 2780400,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Argentine peso.",
+      "easy": "The capital city is Buenos Aires."
+    }
+  },
+  {
+    "id": "ARM",
+    "numericCode": "051",
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Armenian dram",
+    "languages": [
+      "Armenian"
+    ],
+    "flag": "🇦🇲",
+    "coordinates": [
+      45,
+      40
+    ],
+    "borders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "area": 29743,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Armenian dram.",
+      "easy": "The capital city is Yerevan."
+    }
+  },
+  {
+    "id": "AUS",
+    "numericCode": "036",
+    "name": "Australia",
+    "capital": "Canberra",
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "currency": "Australian dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇦🇺",
+    "coordinates": [
+      133,
+      -27
+    ],
+    "borders": [],
+    "area": 7692024,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Australia and New Zealand.",
+      "medium": "The local currency is Australian dollar.",
+      "easy": "The capital city is Canberra."
+    }
+  },
+  {
+    "id": "AUT",
+    "numericCode": "040",
+    "name": "Austria",
+    "capital": "Vienna",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Euro",
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "flag": "🇦🇹",
+    "coordinates": [
+      13.33333333,
+      47.33333333
+    ],
+    "borders": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "area": 83871,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Vienna."
+    }
+  },
+  {
+    "id": "AZE",
+    "numericCode": "031",
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Azerbaijani manat",
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "flag": "🇦🇿",
+    "coordinates": [
+      47.5,
+      40.5
+    ],
+    "borders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "area": 86600,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Azerbaijani manat.",
+      "easy": "The capital city is Baku."
+    }
+  },
+  {
+    "id": "BHS",
+    "numericCode": "044",
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Bahamian dollar, United States dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇧🇸",
+    "coordinates": [
+      -76,
+      24.25
+    ],
+    "borders": [],
+    "area": 13943,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Bahamian dollar.",
+      "easy": "The capital city is Nassau."
+    }
+  },
+  {
+    "id": "BHR",
+    "numericCode": "048",
+    "name": "Bahrain",
+    "capital": "Manama",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Bahraini dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇧🇭",
+    "coordinates": [
+      50.55,
+      26
+    ],
+    "borders": [],
+    "area": 765,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Bahraini dinar.",
+      "easy": "The capital city is Manama."
+    }
+  },
+  {
+    "id": "BGD",
+    "numericCode": "050",
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Bangladeshi taka",
+    "languages": [
+      "Bengali"
+    ],
+    "flag": "🇧🇩",
+    "coordinates": [
+      90,
+      24
+    ],
+    "borders": [
+      "MMR",
+      "IND"
+    ],
+    "area": 147570,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Bangladeshi taka.",
+      "easy": "The capital city is Dhaka."
+    }
+  },
+  {
+    "id": "BRB",
+    "numericCode": "052",
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Barbadian dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇧🇧",
+    "coordinates": [
+      -59.53333333,
+      13.16666666
+    ],
+    "borders": [],
+    "area": 430,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Barbadian dollar.",
+      "easy": "The capital city is Bridgetown."
+    }
+  },
+  {
+    "id": "BLR",
+    "numericCode": "112",
+    "name": "Belarus",
+    "capital": "Minsk",
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "currency": "Belarusian ruble",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "flag": "🇧🇾",
+    "coordinates": [
+      28,
+      53
+    ],
+    "borders": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "area": 207600,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Europe.",
+      "medium": "The local currency is Belarusian ruble.",
+      "easy": "The capital city is Minsk."
+    }
+  },
+  {
+    "id": "BEL",
+    "numericCode": "056",
+    "name": "Belgium",
+    "capital": "Brussels",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "flag": "🇧🇪",
+    "coordinates": [
+      4,
+      50.83333333
+    ],
+    "borders": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "area": 30528,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Brussels."
+    }
+  },
+  {
+    "id": "BLZ",
+    "numericCode": "084",
+    "name": "Belize",
+    "capital": "Belmopan",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Belize dollar",
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "flag": "🇧🇿",
+    "coordinates": [
+      -88.75,
+      17.25
+    ],
+    "borders": [
+      "GTM",
+      "MEX"
+    ],
+    "area": 22966,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Belize dollar.",
+      "easy": "The capital city is Belmopan."
+    }
+  },
+  {
+    "id": "BEN",
+    "numericCode": "204",
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇧🇯",
+    "coordinates": [
+      2.25,
+      9.5
+    ],
+    "borders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "area": 112622,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Porto-Novo."
+    }
+  },
+  {
+    "id": "BTN",
+    "numericCode": "064",
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Bhutanese ngultrum, Indian rupee",
+    "languages": [
+      "Dzongkha"
+    ],
+    "flag": "🇧🇹",
+    "coordinates": [
+      90.5,
+      27.5
+    ],
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "area": 38394,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Bhutanese ngultrum.",
+      "easy": "The capital city is Thimphu."
+    }
+  },
+  {
+    "id": "BOL",
+    "numericCode": "068",
+    "name": "Bolivia",
+    "capital": "Sucre",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Bolivian boliviano",
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "flag": "🇧🇴",
+    "coordinates": [
+      -65,
+      -17
+    ],
+    "borders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "area": 1098581,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Bolivian boliviano.",
+      "easy": "The capital city is Sucre."
+    }
+  },
+  {
+    "id": "BIH",
+    "numericCode": "070",
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Bosnia and Herzegovina convertible mark",
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "flag": "🇧🇦",
+    "coordinates": [
+      18,
+      44
+    ],
+    "borders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "area": 51209,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Bosnia and Herzegovina convertible mark.",
+      "easy": "The capital city is Sarajevo."
+    }
+  },
+  {
+    "id": "BWA",
+    "numericCode": "072",
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "currency": "Botswana pula",
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "flag": "🇧🇼",
+    "coordinates": [
+      24,
+      -22
+    ],
+    "borders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "area": 582000,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Africa.",
+      "medium": "The local currency is Botswana pula.",
+      "easy": "The capital city is Gaborone."
+    }
+  },
+  {
+    "id": "BRA",
+    "numericCode": "076",
+    "name": "Brazil",
+    "capital": "Brasília",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Brazilian real",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇧🇷",
+    "coordinates": [
+      -55,
+      -10
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "area": 8515767,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Brazilian real.",
+      "easy": "The capital city is Brasília."
+    }
+  },
+  {
+    "id": "BRN",
+    "numericCode": "096",
+    "name": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Brunei dollar, Singapore dollar",
+    "languages": [
+      "Malay"
+    ],
+    "flag": "🇧🇳",
+    "coordinates": [
+      114.66666666,
+      4.5
+    ],
+    "borders": [
+      "MYS"
+    ],
+    "area": 5765,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Brunei dollar.",
+      "easy": "The capital city is Bandar Seri Begawan."
+    }
+  },
+  {
+    "id": "BGR",
+    "numericCode": "100",
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Euro",
+    "languages": [
+      "Bulgarian"
+    ],
+    "flag": "🇧🇬",
+    "coordinates": [
+      25,
+      43
+    ],
+    "borders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "area": 110879,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Sofia."
+    }
+  },
+  {
+    "id": "BFA",
+    "numericCode": "854",
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇧🇫",
+    "coordinates": [
+      -2,
+      13
+    ],
+    "borders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "area": 272967,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Ouagadougou."
+    }
+  },
+  {
+    "id": "BDI",
+    "numericCode": "108",
+    "name": "Burundi",
+    "capital": "Gitega",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Burundian franc",
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "flag": "🇧🇮",
+    "coordinates": [
+      30,
+      -3.5
+    ],
+    "borders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "area": 27834,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Burundian franc.",
+      "easy": "The capital city is Gitega."
+    }
+  },
+  {
+    "id": "KHM",
+    "numericCode": "116",
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Cambodian riel, United States dollar",
+    "languages": [
+      "Khmer"
+    ],
+    "flag": "🇰🇭",
+    "coordinates": [
+      105,
+      13
+    ],
+    "borders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "area": 181035,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Cambodian riel.",
+      "easy": "The capital city is Phnom Penh."
+    }
+  },
+  {
+    "id": "CMR",
+    "numericCode": "120",
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flag": "🇨🇲",
+    "coordinates": [
+      12,
+      6
+    ],
+    "borders": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ],
+    "area": 475442,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is Yaoundé."
+    }
+  },
+  {
+    "id": "CAN",
+    "numericCode": "124",
+    "name": "Canada",
+    "capital": "Ottawa",
+    "continent": "Americas",
+    "subregion": "North America",
+    "currency": "Canadian dollar",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flag": "🇨🇦",
+    "coordinates": [
+      -95,
+      60
+    ],
+    "borders": [
+      "USA"
+    ],
+    "area": 9984670,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in North America.",
+      "medium": "The local currency is Canadian dollar.",
+      "easy": "The capital city is Ottawa."
+    }
+  },
+  {
+    "id": "CPV",
+    "numericCode": "132",
+    "name": "Cape Verde",
+    "capital": "Praia",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Cape Verdean escudo",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇨🇻",
+    "coordinates": [
+      -24,
+      16
+    ],
+    "borders": [],
+    "area": 4033,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Cape Verdean escudo.",
+      "easy": "The capital city is Praia."
+    }
+  },
+  {
+    "id": "CAF",
+    "numericCode": "140",
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "flag": "🇨🇫",
+    "coordinates": [
+      21,
+      7
+    ],
+    "borders": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "area": 622984,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is Bangui."
+    }
+  },
+  {
+    "id": "TCD",
+    "numericCode": "148",
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flag": "🇹🇩",
+    "coordinates": [
+      19,
+      15
+    ],
+    "borders": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "area": 1284000,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is N'Djamena."
+    }
+  },
+  {
+    "id": "CHL",
+    "numericCode": "152",
+    "name": "Chile",
+    "capital": "Santiago",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Chilean peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇨🇱",
+    "coordinates": [
+      -71,
+      -30
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "area": 756102,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Chilean peso.",
+      "easy": "The capital city is Santiago."
+    }
+  },
+  {
+    "id": "CHN",
+    "numericCode": "156",
+    "name": "China",
+    "capital": "Beijing",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "Chinese yuan",
+    "languages": [
+      "Chinese"
+    ],
+    "flag": "🇨🇳",
+    "coordinates": [
+      105,
+      35
+    ],
+    "borders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "area": 9706961,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is Chinese yuan.",
+      "easy": "The capital city is Beijing."
+    }
+  },
+  {
+    "id": "COL",
+    "numericCode": "170",
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Colombian peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇨🇴",
+    "coordinates": [
+      -72,
+      4
+    ],
+    "borders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "area": 1141748,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Colombian peso.",
+      "easy": "The capital city is Bogotá."
+    }
+  },
+  {
+    "id": "COM",
+    "numericCode": "174",
+    "name": "Comoros",
+    "capital": "Moroni",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Comorian franc",
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "flag": "🇰🇲",
+    "coordinates": [
+      44.25,
+      -12.16666666
+    ],
+    "borders": [],
+    "area": 1862,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Comorian franc.",
+      "easy": "The capital city is Moroni."
+    }
+  },
+  {
+    "id": "COG",
+    "numericCode": "178",
+    "name": "Congo",
+    "capital": "Brazzaville",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "flag": "🇨🇬",
+    "coordinates": [
+      15,
+      -1
+    ],
+    "borders": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "area": 342000,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is Brazzaville."
+    }
+  },
+  {
+    "id": "CRI",
+    "numericCode": "188",
+    "name": "Costa Rica",
+    "capital": "San José",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Costa Rican colón",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇨🇷",
+    "coordinates": [
+      -84,
+      10
+    ],
+    "borders": [
+      "NIC",
+      "PAN"
+    ],
+    "area": 51100,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Costa Rican colón.",
+      "easy": "The capital city is San José."
+    }
+  },
+  {
+    "id": "HRV",
+    "numericCode": "191",
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Euro",
+    "languages": [
+      "Croatian"
+    ],
+    "flag": "🇭🇷",
+    "coordinates": [
+      15.5,
+      45.16666666
+    ],
+    "borders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "area": 56594,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Zagreb."
+    }
+  },
+  {
+    "id": "CUB",
+    "numericCode": "192",
+    "name": "Cuba",
+    "capital": "Havana",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Cuban peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇨🇺",
+    "coordinates": [
+      -80,
+      21.5
+    ],
+    "borders": [],
+    "area": 109884,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Cuban peso.",
+      "easy": "The capital city is Havana."
+    }
+  },
+  {
+    "id": "CYP",
+    "numericCode": "196",
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "flag": "🇨🇾",
+    "coordinates": [
+      33,
+      35
+    ],
+    "borders": [],
+    "area": 9251,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Nicosia."
+    }
+  },
+  {
+    "id": "CZE",
+    "numericCode": "203",
+    "name": "Czechia",
+    "capital": "Prague",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Czech koruna",
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "flag": "🇨🇿",
+    "coordinates": [
+      15.5,
+      49.75
+    ],
+    "borders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "area": 78865,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Czech koruna.",
+      "easy": "The capital city is Prague."
+    }
+  },
+  {
+    "id": "DNK",
+    "numericCode": "208",
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Danish krone",
+    "languages": [
+      "Danish"
+    ],
+    "flag": "🇩🇰",
+    "coordinates": [
+      10,
+      56
+    ],
+    "borders": [
+      "DEU"
+    ],
+    "area": 43094,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Danish krone.",
+      "easy": "The capital city is Copenhagen."
+    }
+  },
+  {
+    "id": "DJI",
+    "numericCode": "262",
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Djiboutian franc",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flag": "🇩🇯",
+    "coordinates": [
+      43,
+      11.5
+    ],
+    "borders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "area": 23200,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Djiboutian franc.",
+      "easy": "The capital city is Djibouti."
+    }
+  },
+  {
+    "id": "DMA",
+    "numericCode": "212",
+    "name": "Dominica",
+    "capital": "Roseau",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇩🇲",
+    "coordinates": [
+      -61.33333333,
+      15.41666666
+    ],
+    "borders": [],
+    "area": 751,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is Roseau."
+    }
+  },
+  {
+    "id": "DOM",
+    "numericCode": "214",
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Dominican peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇩🇴",
+    "coordinates": [
+      -70.66666666,
+      19
+    ],
+    "borders": [
+      "HTI"
+    ],
+    "area": 48671,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Dominican peso.",
+      "easy": "The capital city is Santo Domingo."
+    }
+  },
+  {
+    "id": "COD",
+    "numericCode": "180",
+    "name": "DR Congo",
+    "capital": "Kinshasa",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Congolese franc",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "flag": "🇨🇩",
+    "coordinates": [
+      25,
+      0
+    ],
+    "borders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "area": 2344858,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Congolese franc.",
+      "easy": "The capital city is Kinshasa."
+    }
+  },
+  {
+    "id": "ECU",
+    "numericCode": "218",
+    "name": "Ecuador",
+    "capital": "Quito",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "United States dollar",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇪🇨",
+    "coordinates": [
+      -77.5,
+      -2
+    ],
+    "borders": [
+      "COL",
+      "PER"
+    ],
+    "area": 276841,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is Quito."
+    }
+  },
+  {
+    "id": "EGY",
+    "numericCode": "818",
+    "name": "Egypt",
+    "capital": "Cairo",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Egyptian pound",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇪🇬",
+    "coordinates": [
+      30,
+      27
+    ],
+    "borders": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "area": 1002450,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Egyptian pound.",
+      "easy": "The capital city is Cairo."
+    }
+  },
+  {
+    "id": "SLV",
+    "numericCode": "222",
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "United States dollar",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇸🇻",
+    "coordinates": [
+      -88.91666666,
+      13.83333333
+    ],
+    "borders": [
+      "GTM",
+      "HND"
+    ],
+    "area": 21041,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is San Salvador."
+    }
+  },
+  {
+    "id": "GNQ",
+    "numericCode": "226",
+    "name": "Equatorial Guinea",
+    "capital": "Ciudad de la Paz",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "flag": "🇬🇶",
+    "coordinates": [
+      10,
+      2
+    ],
+    "borders": [
+      "CMR",
+      "GAB"
+    ],
+    "area": 28051,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is Ciudad de la Paz."
+    }
+  },
+  {
+    "id": "ERI",
+    "numericCode": "232",
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Eritrean nakfa",
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "flag": "🇪🇷",
+    "coordinates": [
+      39,
+      15
+    ],
+    "borders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "area": 117600,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Eritrean nakfa.",
+      "easy": "The capital city is Asmara."
+    }
+  },
+  {
+    "id": "EST",
+    "numericCode": "233",
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Estonian"
+    ],
+    "flag": "🇪🇪",
+    "coordinates": [
+      26,
+      59
+    ],
+    "borders": [
+      "LVA",
+      "RUS"
+    ],
+    "area": 45227,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Tallinn."
+    }
+  },
+  {
+    "id": "SWZ",
+    "numericCode": "748",
+    "name": "Eswatini",
+    "capital": "Lobamba",
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "currency": "Swazi lilangeni, South African rand",
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "flag": "🇸🇿",
+    "coordinates": [
+      31.5,
+      -26.5
+    ],
+    "borders": [
+      "MOZ",
+      "ZAF"
+    ],
+    "area": 17364,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Africa.",
+      "medium": "The local currency is Swazi lilangeni.",
+      "easy": "The capital city is Lobamba."
+    }
+  },
+  {
+    "id": "ETH",
+    "numericCode": "231",
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Ethiopian birr",
+    "languages": [
+      "Amharic"
+    ],
+    "flag": "🇪🇹",
+    "coordinates": [
+      38,
+      8
+    ],
+    "borders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "area": 1104300,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Ethiopian birr.",
+      "easy": "The capital city is Addis Ababa."
+    }
+  },
+  {
+    "id": "FJI",
+    "numericCode": "242",
+    "name": "Fiji",
+    "capital": "Suva",
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "currency": "Fijian dollar",
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "flag": "🇫🇯",
+    "coordinates": [
+      175,
+      -18
+    ],
+    "borders": [],
+    "area": 18272,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Melanesia.",
+      "medium": "The local currency is Fijian dollar.",
+      "easy": "The capital city is Suva."
+    }
+  },
+  {
+    "id": "FIN",
+    "numericCode": "246",
+    "name": "Finland",
+    "capital": "Helsinki",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "flag": "🇫🇮",
+    "coordinates": [
+      26,
+      64
+    ],
+    "borders": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ],
+    "area": 338424,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Helsinki."
+    }
+  },
+  {
+    "id": "FRA",
+    "numericCode": "250",
+    "name": "France",
+    "capital": "Paris",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇫🇷",
+    "coordinates": [
+      2,
+      46
+    ],
+    "borders": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ],
+    "area": 551695,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Paris."
+    }
+  },
+  {
+    "id": "GAB",
+    "numericCode": "266",
+    "name": "Gabon",
+    "capital": "Libreville",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "Central African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇬🇦",
+    "coordinates": [
+      11.75,
+      -1
+    ],
+    "borders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "area": 267668,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is Central African CFA franc.",
+      "easy": "The capital city is Libreville."
+    }
+  },
+  {
+    "id": "GMB",
+    "numericCode": "270",
+    "name": "Gambia",
+    "capital": "Banjul",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "dalasi",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇬🇲",
+    "coordinates": [
+      -16.56666666,
+      13.46666666
+    ],
+    "borders": [
+      "SEN"
+    ],
+    "area": 10689,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is dalasi.",
+      "easy": "The capital city is Banjul."
+    }
+  },
+  {
+    "id": "GEO",
+    "numericCode": "268",
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "lari",
+    "languages": [
+      "Georgian"
+    ],
+    "flag": "🇬🇪",
+    "coordinates": [
+      43.5,
+      42
+    ],
+    "borders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "area": 69700,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is lari.",
+      "easy": "The capital city is Tbilisi."
+    }
+  },
+  {
+    "id": "DEU",
+    "numericCode": "276",
+    "name": "Germany",
+    "capital": "Berlin",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "German"
+    ],
+    "flag": "🇩🇪",
+    "coordinates": [
+      9,
+      51
+    ],
+    "borders": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "area": 357114,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Berlin."
+    }
+  },
+  {
+    "id": "GHA",
+    "numericCode": "288",
+    "name": "Ghana",
+    "capital": "Accra",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Ghanaian cedi",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇬🇭",
+    "coordinates": [
+      -2,
+      8
+    ],
+    "borders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "area": 238533,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Ghanaian cedi.",
+      "easy": "The capital city is Accra."
+    }
+  },
+  {
+    "id": "GRC",
+    "numericCode": "300",
+    "name": "Greece",
+    "capital": "Athens",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Greek"
+    ],
+    "flag": "🇬🇷",
+    "coordinates": [
+      22,
+      39
+    ],
+    "borders": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ],
+    "area": 131990,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Athens."
+    }
+  },
+  {
+    "id": "GRD",
+    "numericCode": "308",
+    "name": "Grenada",
+    "capital": "St. George's",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇬🇩",
+    "coordinates": [
+      -61.66666666,
+      12.11666666
+    ],
+    "borders": [],
+    "area": 344,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is St. George's."
+    }
+  },
+  {
+    "id": "GTM",
+    "numericCode": "320",
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Guatemalan quetzal",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇬🇹",
+    "coordinates": [
+      -90.25,
+      15.5
+    ],
+    "borders": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "area": 108889,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Guatemalan quetzal.",
+      "easy": "The capital city is Guatemala City."
+    }
+  },
+  {
+    "id": "GIN",
+    "numericCode": "324",
+    "name": "Guinea",
+    "capital": "Conakry",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Guinean franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇬🇳",
+    "coordinates": [
+      -10,
+      11
+    ],
+    "borders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "area": 245857,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Guinean franc.",
+      "easy": "The capital city is Conakry."
+    }
+  },
+  {
+    "id": "GNB",
+    "numericCode": "624",
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "flag": "🇬🇼",
+    "coordinates": [
+      -15,
+      12
+    ],
+    "borders": [
+      "GIN",
+      "SEN"
+    ],
+    "area": 36125,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Bissau."
+    }
+  },
+  {
+    "id": "GUY",
+    "numericCode": "328",
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Guyanese dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇬🇾",
+    "coordinates": [
+      -59,
+      5
+    ],
+    "borders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "area": 214969,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Guyanese dollar.",
+      "easy": "The capital city is Georgetown."
+    }
+  },
+  {
+    "id": "HTI",
+    "numericCode": "332",
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Haitian gourde",
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "flag": "🇭🇹",
+    "coordinates": [
+      -72.41666666,
+      19
+    ],
+    "borders": [
+      "DOM"
+    ],
+    "area": 27750,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Haitian gourde.",
+      "easy": "The capital city is Port-au-Prince."
+    }
+  },
+  {
+    "id": "HND",
+    "numericCode": "340",
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Honduran lempira",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇭🇳",
+    "coordinates": [
+      -86.5,
+      15
+    ],
+    "borders": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ],
+    "area": 112492,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Honduran lempira.",
+      "easy": "The capital city is Tegucigalpa."
+    }
+  },
+  {
+    "id": "HUN",
+    "numericCode": "348",
+    "name": "Hungary",
+    "capital": "Budapest",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Hungarian forint",
+    "languages": [
+      "Hungarian"
+    ],
+    "flag": "🇭🇺",
+    "coordinates": [
+      20,
+      47
+    ],
+    "borders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "area": 93028,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Hungarian forint.",
+      "easy": "The capital city is Budapest."
+    }
+  },
+  {
+    "id": "ISL",
+    "numericCode": "352",
+    "name": "Iceland",
+    "capital": "Reykjavik",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Icelandic króna",
+    "languages": [
+      "Icelandic"
+    ],
+    "flag": "🇮🇸",
+    "coordinates": [
+      -18,
+      65
+    ],
+    "borders": [],
+    "area": 103000,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Icelandic króna.",
+      "easy": "The capital city is Reykjavik."
+    }
+  },
+  {
+    "id": "IND",
+    "numericCode": "356",
+    "name": "India",
+    "capital": "New Delhi",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Indian rupee",
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "flag": "🇮🇳",
+    "coordinates": [
+      77,
+      20
+    ],
+    "borders": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ],
+    "area": 3287590,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Indian rupee.",
+      "easy": "The capital city is New Delhi."
+    }
+  },
+  {
+    "id": "IDN",
+    "numericCode": "360",
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Indonesian rupiah",
+    "languages": [
+      "Indonesian"
+    ],
+    "flag": "🇮🇩",
+    "coordinates": [
+      120,
+      -5
+    ],
+    "borders": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
+    "area": 1904569,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Indonesian rupiah.",
+      "easy": "The capital city is Jakarta."
+    }
+  },
+  {
+    "id": "IRN",
+    "numericCode": "364",
+    "name": "Iran",
+    "capital": "Tehran",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Iranian rial",
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "flag": "🇮🇷",
+    "coordinates": [
+      53,
+      32
+    ],
+    "borders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ],
+    "area": 1648195,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Iranian rial.",
+      "easy": "The capital city is Tehran."
+    }
+  },
+  {
+    "id": "IRQ",
+    "numericCode": "368",
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Iraqi dinar",
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "flag": "🇮🇶",
+    "coordinates": [
+      44,
+      33
+    ],
+    "borders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "area": 438317,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Iraqi dinar.",
+      "easy": "The capital city is Baghdad."
+    }
+  },
+  {
+    "id": "IRL",
+    "numericCode": "372",
+    "name": "Ireland",
+    "capital": "Dublin",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Euro",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "flag": "🇮🇪",
+    "coordinates": [
+      -8,
+      53
+    ],
+    "borders": [
+      "GBR"
+    ],
+    "area": 70273,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Dublin."
+    }
+  },
+  {
+    "id": "ISR",
+    "numericCode": "376",
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Israeli new shekel",
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "flag": "🇮🇱",
+    "coordinates": [
+      35.13,
+      31.47
+    ],
+    "borders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "area": 20770,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Israeli new shekel.",
+      "easy": "The capital city is Jerusalem."
+    }
+  },
+  {
+    "id": "ITA",
+    "numericCode": "380",
+    "name": "Italy",
+    "capital": "Rome",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Italian"
+    ],
+    "flag": "🇮🇹",
+    "coordinates": [
+      12.83333333,
+      42.83333333
+    ],
+    "borders": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "area": 301336,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Rome."
+    }
+  },
+  {
+    "id": "CIV",
+    "numericCode": "384",
+    "name": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇨🇮",
+    "coordinates": [
+      -5,
+      8
+    ],
+    "borders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "area": 322463,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Yamoussoukro."
+    }
+  },
+  {
+    "id": "JAM",
+    "numericCode": "388",
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Jamaican dollar",
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "flag": "🇯🇲",
+    "coordinates": [
+      -77.5,
+      18.25
+    ],
+    "borders": [],
+    "area": 10991,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Jamaican dollar.",
+      "easy": "The capital city is Kingston."
+    }
+  },
+  {
+    "id": "JPN",
+    "numericCode": "392",
+    "name": "Japan",
+    "capital": "Tokyo",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "Japanese yen",
+    "languages": [
+      "Japanese"
+    ],
+    "flag": "🇯🇵",
+    "coordinates": [
+      138,
+      36
+    ],
+    "borders": [],
+    "area": 377930,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is Japanese yen.",
+      "easy": "The capital city is Tokyo."
+    }
+  },
+  {
+    "id": "JOR",
+    "numericCode": "400",
+    "name": "Jordan",
+    "capital": "Amman",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Jordanian dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇯🇴",
+    "coordinates": [
+      36,
+      31
+    ],
+    "borders": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "area": 89342,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Jordanian dinar.",
+      "easy": "The capital city is Amman."
+    }
+  },
+  {
+    "id": "KAZ",
+    "numericCode": "398",
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "currency": "Kazakhstani tenge",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "flag": "🇰🇿",
+    "coordinates": [
+      68,
+      48
+    ],
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "area": 2724900,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Asia.",
+      "medium": "The local currency is Kazakhstani tenge.",
+      "easy": "The capital city is Astana."
+    }
+  },
+  {
+    "id": "KEN",
+    "numericCode": "404",
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Kenyan shilling",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flag": "🇰🇪",
+    "coordinates": [
+      38,
+      1
+    ],
+    "borders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "area": 580367,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Kenyan shilling.",
+      "easy": "The capital city is Nairobi."
+    }
+  },
+  {
+    "id": "KIR",
+    "numericCode": "296",
+    "name": "Kiribati",
+    "capital": "South Tarawa",
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "currency": "Australian dollar, Kiribati dollar",
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "flag": "🇰🇮",
+    "coordinates": [
+      173,
+      1.41666666
+    ],
+    "borders": [],
+    "area": 811,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Micronesia.",
+      "medium": "The local currency is Australian dollar.",
+      "easy": "The capital city is South Tarawa."
+    }
+  },
+  {
+    "id": "UNK",
+    "numericCode": "",
+    "name": "Kosovo",
+    "capital": "Pristina",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Euro",
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "flag": "🇽🇰",
+    "coordinates": [
+      21.166667,
+      42.666667
+    ],
+    "borders": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "area": 10908,
+    "landlocked": true,
+    "independent": null,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Pristina."
+    }
+  },
+  {
+    "id": "KWT",
+    "numericCode": "414",
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Kuwaiti dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇰🇼",
+    "coordinates": [
+      45.75,
+      29.5
+    ],
+    "borders": [
+      "IRQ",
+      "SAU"
+    ],
+    "area": 17818,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Kuwaiti dinar.",
+      "easy": "The capital city is Kuwait City."
+    }
+  },
+  {
+    "id": "KGZ",
+    "numericCode": "417",
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "currency": "Kyrgyzstani som",
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "flag": "🇰🇬",
+    "coordinates": [
+      75,
+      41
+    ],
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "area": 199951,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Asia.",
+      "medium": "The local currency is Kyrgyzstani som.",
+      "easy": "The capital city is Bishkek."
+    }
+  },
+  {
+    "id": "LAO",
+    "numericCode": "418",
+    "name": "Laos",
+    "capital": "Vientiane",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Lao kip",
+    "languages": [
+      "Lao"
+    ],
+    "flag": "🇱🇦",
+    "coordinates": [
+      105,
+      18
+    ],
+    "borders": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ],
+    "area": 236800,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Lao kip.",
+      "easy": "The capital city is Vientiane."
+    }
+  },
+  {
+    "id": "LVA",
+    "numericCode": "428",
+    "name": "Latvia",
+    "capital": "Riga",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Latvian"
+    ],
+    "flag": "🇱🇻",
+    "coordinates": [
+      25,
+      57
+    ],
+    "borders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "area": 64559,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Riga."
+    }
+  },
+  {
+    "id": "LBN",
+    "numericCode": "422",
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Lebanese pound",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flag": "🇱🇧",
+    "coordinates": [
+      35.83333333,
+      33.83333333
+    ],
+    "borders": [
+      "ISR",
+      "SYR"
+    ],
+    "area": 10452,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Lebanese pound.",
+      "easy": "The capital city is Beirut."
+    }
+  },
+  {
+    "id": "LSO",
+    "numericCode": "426",
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "currency": "Lesotho loti, South African rand",
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "flag": "🇱🇸",
+    "coordinates": [
+      28.5,
+      -29.5
+    ],
+    "borders": [
+      "ZAF"
+    ],
+    "area": 30355,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Africa.",
+      "medium": "The local currency is Lesotho loti.",
+      "easy": "The capital city is Maseru."
+    }
+  },
+  {
+    "id": "LBR",
+    "numericCode": "430",
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Liberian dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇱🇷",
+    "coordinates": [
+      -9.5,
+      6.5
+    ],
+    "borders": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ],
+    "area": 111369,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Liberian dollar.",
+      "easy": "The capital city is Monrovia."
+    }
+  },
+  {
+    "id": "LBY",
+    "numericCode": "434",
+    "name": "Libya",
+    "capital": "Tripoli",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Libyan dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇱🇾",
+    "coordinates": [
+      17,
+      25
+    ],
+    "borders": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "area": 1759540,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Libyan dinar.",
+      "easy": "The capital city is Tripoli."
+    }
+  },
+  {
+    "id": "LIE",
+    "numericCode": "438",
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Swiss franc",
+    "languages": [
+      "German"
+    ],
+    "flag": "🇱🇮",
+    "coordinates": [
+      9.53333333,
+      47.26666666
+    ],
+    "borders": [
+      "AUT",
+      "CHE"
+    ],
+    "area": 160,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Swiss franc.",
+      "easy": "The capital city is Vaduz."
+    }
+  },
+  {
+    "id": "LTU",
+    "numericCode": "440",
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Lithuanian"
+    ],
+    "flag": "🇱🇹",
+    "coordinates": [
+      24,
+      56
+    ],
+    "borders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "area": 65300,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Vilnius."
+    }
+  },
+  {
+    "id": "LUX",
+    "numericCode": "442",
+    "name": "Luxembourg",
+    "capital": "Luxembourg",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "flag": "🇱🇺",
+    "coordinates": [
+      6.16666666,
+      49.75
+    ],
+    "borders": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "area": 2586,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Luxembourg."
+    }
+  },
+  {
+    "id": "MDG",
+    "numericCode": "450",
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Malagasy ariary",
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "flag": "🇲🇬",
+    "coordinates": [
+      47,
+      -20
+    ],
+    "borders": [],
+    "area": 587041,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Malagasy ariary.",
+      "easy": "The capital city is Antananarivo."
+    }
+  },
+  {
+    "id": "MWI",
+    "numericCode": "454",
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Malawian kwacha",
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "flag": "🇲🇼",
+    "coordinates": [
+      34,
+      -13.5
+    ],
+    "borders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "area": 118484,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Malawian kwacha.",
+      "easy": "The capital city is Lilongwe."
+    }
+  },
+  {
+    "id": "MYS",
+    "numericCode": "458",
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Malaysian ringgit",
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "flag": "🇲🇾",
+    "coordinates": [
+      112.5,
+      2.5
+    ],
+    "borders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "area": 330803,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Malaysian ringgit.",
+      "easy": "The capital city is Kuala Lumpur."
+    }
+  },
+  {
+    "id": "MDV",
+    "numericCode": "462",
+    "name": "Maldives",
+    "capital": "Malé",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Maldivian rufiyaa",
+    "languages": [
+      "Maldivian"
+    ],
+    "flag": "🇲🇻",
+    "coordinates": [
+      73,
+      3.25
+    ],
+    "borders": [],
+    "area": 300,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Maldivian rufiyaa.",
+      "easy": "The capital city is Malé."
+    }
+  },
+  {
+    "id": "MLI",
+    "numericCode": "466",
+    "name": "Mali",
+    "capital": "Bamako",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇲🇱",
+    "coordinates": [
+      -4,
+      17
+    ],
+    "borders": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "area": 1240192,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Bamako."
+    }
+  },
+  {
+    "id": "MLT",
+    "numericCode": "470",
+    "name": "Malta",
+    "capital": "Valletta",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "flag": "🇲🇹",
+    "coordinates": [
+      14.58333333,
+      35.83333333
+    ],
+    "borders": [],
+    "area": 316,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Valletta."
+    }
+  },
+  {
+    "id": "MHL",
+    "numericCode": "584",
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "currency": "United States dollar",
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "flag": "🇲🇭",
+    "coordinates": [
+      168,
+      9
+    ],
+    "borders": [],
+    "area": 181,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Micronesia.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is Majuro."
+    }
+  },
+  {
+    "id": "MRT",
+    "numericCode": "478",
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Mauritanian ouguiya",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇲🇷",
+    "coordinates": [
+      -12,
+      20
+    ],
+    "borders": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ],
+    "area": 1030700,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Mauritanian ouguiya.",
+      "easy": "The capital city is Nouakchott."
+    }
+  },
+  {
+    "id": "MUS",
+    "numericCode": "480",
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Mauritian rupee",
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "flag": "🇲🇺",
+    "coordinates": [
+      57.55,
+      -20.28333333
+    ],
+    "borders": [],
+    "area": 2040,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Mauritian rupee.",
+      "easy": "The capital city is Port Louis."
+    }
+  },
+  {
+    "id": "MEX",
+    "numericCode": "484",
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "continent": "Americas",
+    "subregion": "North America",
+    "currency": "Mexican peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇲🇽",
+    "coordinates": [
+      -102,
+      23
+    ],
+    "borders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "area": 1964375,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in North America.",
+      "medium": "The local currency is Mexican peso.",
+      "easy": "The capital city is Mexico City."
+    }
+  },
+  {
+    "id": "FSM",
+    "numericCode": "583",
+    "name": "Micronesia",
+    "capital": "Palikir",
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "currency": "",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇫🇲",
+    "coordinates": [
+      158.25,
+      6.91666666
+    ],
+    "borders": [],
+    "area": 702,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Micronesia.",
+      "medium": "The local currency is unknown.",
+      "easy": "The capital city is Palikir."
+    }
+  },
+  {
+    "id": "MDA",
+    "numericCode": "498",
+    "name": "Moldova",
+    "capital": "Chișinău",
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "currency": "Moldovan leu",
+    "languages": [
+      "Moldavian"
+    ],
+    "flag": "🇲🇩",
+    "coordinates": [
+      29,
+      47
+    ],
+    "borders": [
+      "ROU",
+      "UKR"
+    ],
+    "area": 33846,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Europe.",
+      "medium": "The local currency is Moldovan leu.",
+      "easy": "The capital city is Chișinău."
+    }
+  },
+  {
+    "id": "MCO",
+    "numericCode": "492",
+    "name": "Monaco",
+    "capital": "Monaco",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇲🇨",
+    "coordinates": [
+      7.4,
+      43.73333333
+    ],
+    "borders": [
+      "FRA"
+    ],
+    "area": 2.02,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Monaco."
+    }
+  },
+  {
+    "id": "MNG",
+    "numericCode": "496",
+    "name": "Mongolia",
+    "capital": "Ulan Bator",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "Mongolian tögrög",
+    "languages": [
+      "Mongolian"
+    ],
+    "flag": "🇲🇳",
+    "coordinates": [
+      105,
+      46
+    ],
+    "borders": [
+      "CHN",
+      "RUS"
+    ],
+    "area": 1564110,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is Mongolian tögrög.",
+      "easy": "The capital city is Ulan Bator."
+    }
+  },
+  {
+    "id": "MNE",
+    "numericCode": "499",
+    "name": "Montenegro",
+    "capital": "Podgorica",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Euro",
+    "languages": [
+      "Montenegrin"
+    ],
+    "flag": "🇲🇪",
+    "coordinates": [
+      19.3,
+      42.5
+    ],
+    "borders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "UNK",
+      "SRB"
+    ],
+    "area": 13812,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Podgorica."
+    }
+  },
+  {
+    "id": "MAR",
+    "numericCode": "504",
+    "name": "Morocco",
+    "capital": "Rabat",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Moroccan dirham",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "flag": "🇲🇦",
+    "coordinates": [
+      -5,
+      32
+    ],
+    "borders": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "area": 446550,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Moroccan dirham.",
+      "easy": "The capital city is Rabat."
+    }
+  },
+  {
+    "id": "MOZ",
+    "numericCode": "508",
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Mozambican metical",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇲🇿",
+    "coordinates": [
+      35,
+      -18.25
+    ],
+    "borders": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "area": 801590,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Mozambican metical.",
+      "easy": "The capital city is Maputo."
+    }
+  },
+  {
+    "id": "MMR",
+    "numericCode": "104",
+    "name": "Myanmar",
+    "capital": "Naypyidaw",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Burmese kyat",
+    "languages": [
+      "Burmese"
+    ],
+    "flag": "🇲🇲",
+    "coordinates": [
+      98,
+      22
+    ],
+    "borders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "area": 676578,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Burmese kyat.",
+      "easy": "The capital city is Naypyidaw."
+    }
+  },
+  {
+    "id": "NAM",
+    "numericCode": "516",
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "currency": "Namibian dollar, South African rand",
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "flag": "🇳🇦",
+    "coordinates": [
+      17,
+      -22
+    ],
+    "borders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "area": 825615,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Africa.",
+      "medium": "The local currency is Namibian dollar.",
+      "easy": "The capital city is Windhoek."
+    }
+  },
+  {
+    "id": "NRU",
+    "numericCode": "520",
+    "name": "Nauru",
+    "capital": "Yaren",
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "currency": "Australian dollar",
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "flag": "🇳🇷",
+    "coordinates": [
+      166.91666666,
+      -0.53333333
+    ],
+    "borders": [],
+    "area": 21,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Micronesia.",
+      "medium": "The local currency is Australian dollar.",
+      "easy": "The capital city is Yaren."
+    }
+  },
+  {
+    "id": "NPL",
+    "numericCode": "524",
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Nepalese rupee",
+    "languages": [
+      "Nepali"
+    ],
+    "flag": "🇳🇵",
+    "coordinates": [
+      84,
+      28
+    ],
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "area": 147181,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Nepalese rupee.",
+      "easy": "The capital city is Kathmandu."
+    }
+  },
+  {
+    "id": "NLD",
+    "numericCode": "528",
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Euro",
+    "languages": [
+      "Dutch"
+    ],
+    "flag": "🇳🇱",
+    "coordinates": [
+      5.75,
+      52.5
+    ],
+    "borders": [
+      "BEL",
+      "DEU"
+    ],
+    "area": 41850,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Amsterdam."
+    }
+  },
+  {
+    "id": "NZL",
+    "numericCode": "554",
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "currency": "New Zealand dollar",
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "flag": "🇳🇿",
+    "coordinates": [
+      174,
+      -41
+    ],
+    "borders": [],
+    "area": 270467,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Australia and New Zealand.",
+      "medium": "The local currency is New Zealand dollar.",
+      "easy": "The capital city is Wellington."
+    }
+  },
+  {
+    "id": "NIC",
+    "numericCode": "558",
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Nicaraguan córdoba",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇳🇮",
+    "coordinates": [
+      -85,
+      13
+    ],
+    "borders": [
+      "CRI",
+      "HND"
+    ],
+    "area": 130373,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Nicaraguan córdoba.",
+      "easy": "The capital city is Managua."
+    }
+  },
+  {
+    "id": "NER",
+    "numericCode": "562",
+    "name": "Niger",
+    "capital": "Niamey",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇳🇪",
+    "coordinates": [
+      8,
+      16
+    ],
+    "borders": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "area": 1267000,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Niamey."
+    }
+  },
+  {
+    "id": "NGA",
+    "numericCode": "566",
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Nigerian naira",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇳🇬",
+    "coordinates": [
+      8,
+      10
+    ],
+    "borders": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "area": 923768,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Nigerian naira.",
+      "easy": "The capital city is Abuja."
+    }
+  },
+  {
+    "id": "PRK",
+    "numericCode": "408",
+    "name": "North Korea",
+    "capital": "Pyongyang",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "North Korean won",
+    "languages": [
+      "Korean"
+    ],
+    "flag": "🇰🇵",
+    "coordinates": [
+      127,
+      40
+    ],
+    "borders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "area": 120538,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is North Korean won.",
+      "easy": "The capital city is Pyongyang."
+    }
+  },
+  {
+    "id": "MKD",
+    "numericCode": "807",
+    "name": "North Macedonia",
+    "capital": "Skopje",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "denar",
+    "languages": [
+      "Macedonian"
+    ],
+    "flag": "🇲🇰",
+    "coordinates": [
+      22,
+      41.83333333
+    ],
+    "borders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "UNK",
+      "SRB"
+    ],
+    "area": 25713,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is denar.",
+      "easy": "The capital city is Skopje."
+    }
+  },
+  {
+    "id": "NOR",
+    "numericCode": "578",
+    "name": "Norway",
+    "capital": "Oslo",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Norwegian krone",
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "flag": "🇳🇴",
+    "coordinates": [
+      10,
+      62
+    ],
+    "borders": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "area": 323802,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Norwegian krone.",
+      "easy": "The capital city is Oslo."
+    }
+  },
+  {
+    "id": "OMN",
+    "numericCode": "512",
+    "name": "Oman",
+    "capital": "Muscat",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Omani rial",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇴🇲",
+    "coordinates": [
+      57,
+      21
+    ],
+    "borders": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "area": 309500,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Omani rial.",
+      "easy": "The capital city is Muscat."
+    }
+  },
+  {
+    "id": "PAK",
+    "numericCode": "586",
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Pakistani rupee",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "flag": "🇵🇰",
+    "coordinates": [
+      70,
+      30
+    ],
+    "borders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "area": 881912,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Pakistani rupee.",
+      "easy": "The capital city is Islamabad."
+    }
+  },
+  {
+    "id": "PLW",
+    "numericCode": "585",
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "currency": "United States dollar",
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "flag": "🇵🇼",
+    "coordinates": [
+      134.5,
+      7.5
+    ],
+    "borders": [],
+    "area": 459,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Micronesia.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is Ngerulmud."
+    }
+  },
+  {
+    "id": "PSE",
+    "numericCode": "275",
+    "name": "Palestine",
+    "capital": "Ramallah",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Egyptian pound, Israeli new shekel, Jordanian dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇵🇸",
+    "coordinates": [
+      35.2,
+      31.9
+    ],
+    "borders": [
+      "ISR",
+      "EGY",
+      "JOR"
+    ],
+    "area": 6220,
+    "landlocked": false,
+    "independent": false,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Egyptian pound.",
+      "easy": "The capital city is Ramallah."
+    }
+  },
+  {
+    "id": "PAN",
+    "numericCode": "591",
+    "name": "Panama",
+    "capital": "Panama City",
+    "continent": "Americas",
+    "subregion": "Central America",
+    "currency": "Panamanian balboa, United States dollar",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇵🇦",
+    "coordinates": [
+      -80,
+      9
+    ],
+    "borders": [
+      "COL",
+      "CRI"
+    ],
+    "area": 75417,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central America.",
+      "medium": "The local currency is Panamanian balboa.",
+      "easy": "The capital city is Panama City."
+    }
+  },
+  {
+    "id": "PNG",
+    "numericCode": "598",
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "currency": "Papua New Guinean kina",
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "flag": "🇵🇬",
+    "coordinates": [
+      147,
+      -6
+    ],
+    "borders": [
+      "IDN"
+    ],
+    "area": 462840,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Melanesia.",
+      "medium": "The local currency is Papua New Guinean kina.",
+      "easy": "The capital city is Port Moresby."
+    }
+  },
+  {
+    "id": "PRY",
+    "numericCode": "600",
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Paraguayan guaraní",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flag": "🇵🇾",
+    "coordinates": [
+      -58,
+      -23
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "area": 406752,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Paraguayan guaraní.",
+      "easy": "The capital city is Asunción."
+    }
+  },
+  {
+    "id": "PER",
+    "numericCode": "604",
+    "name": "Peru",
+    "capital": "Lima",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Peruvian sol",
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "flag": "🇵🇪",
+    "coordinates": [
+      -76,
+      -10
+    ],
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "area": 1285216,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Peruvian sol.",
+      "easy": "The capital city is Lima."
+    }
+  },
+  {
+    "id": "PHL",
+    "numericCode": "608",
+    "name": "Philippines",
+    "capital": "Manila",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Philippine peso",
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "flag": "🇵🇭",
+    "coordinates": [
+      122,
+      13
+    ],
+    "borders": [],
+    "area": 342353,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Philippine peso.",
+      "easy": "The capital city is Manila."
+    }
+  },
+  {
+    "id": "POL",
+    "numericCode": "616",
+    "name": "Poland",
+    "capital": "Warsaw",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Polish złoty",
+    "languages": [
+      "Polish"
+    ],
+    "flag": "🇵🇱",
+    "coordinates": [
+      20,
+      52
+    ],
+    "borders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "area": 312679,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Polish złoty.",
+      "easy": "The capital city is Warsaw."
+    }
+  },
+  {
+    "id": "PRT",
+    "numericCode": "620",
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇵🇹",
+    "coordinates": [
+      -8,
+      39.5
+    ],
+    "borders": [
+      "ESP"
+    ],
+    "area": 92090,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Lisbon."
+    }
+  },
+  {
+    "id": "QAT",
+    "numericCode": "634",
+    "name": "Qatar",
+    "capital": "Doha",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Qatari riyal",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇶🇦",
+    "coordinates": [
+      51.25,
+      25.5
+    ],
+    "borders": [
+      "SAU"
+    ],
+    "area": 11586,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Qatari riyal.",
+      "easy": "The capital city is Doha."
+    }
+  },
+  {
+    "id": "ROU",
+    "numericCode": "642",
+    "name": "Romania",
+    "capital": "Bucharest",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Romanian leu",
+    "languages": [
+      "Romanian"
+    ],
+    "flag": "🇷🇴",
+    "coordinates": [
+      25,
+      46
+    ],
+    "borders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "area": 238391,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Romanian leu.",
+      "easy": "The capital city is Bucharest."
+    }
+  },
+  {
+    "id": "RUS",
+    "numericCode": "643",
+    "name": "Russia",
+    "capital": "Moscow",
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "currency": "Russian ruble",
+    "languages": [
+      "Russian"
+    ],
+    "flag": "🇷🇺",
+    "coordinates": [
+      100,
+      60
+    ],
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "area": 17098242,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Europe.",
+      "medium": "The local currency is Russian ruble.",
+      "easy": "The capital city is Moscow."
+    }
+  },
+  {
+    "id": "RWA",
+    "numericCode": "646",
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Rwandan franc",
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "flag": "🇷🇼",
+    "coordinates": [
+      30,
+      -2
+    ],
+    "borders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "area": 26338,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Rwandan franc.",
+      "easy": "The capital city is Kigali."
+    }
+  },
+  {
+    "id": "KNA",
+    "numericCode": "659",
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇰🇳",
+    "coordinates": [
+      -62.75,
+      17.33333333
+    ],
+    "borders": [],
+    "area": 261,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is Basseterre."
+    }
+  },
+  {
+    "id": "LCA",
+    "numericCode": "662",
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇱🇨",
+    "coordinates": [
+      -60.96666666,
+      13.88333333
+    ],
+    "borders": [],
+    "area": 616,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is Castries."
+    }
+  },
+  {
+    "id": "VCT",
+    "numericCode": "670",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Eastern Caribbean dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇻🇨",
+    "coordinates": [
+      -61.2,
+      13.25
+    ],
+    "borders": [],
+    "area": 389,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Eastern Caribbean dollar.",
+      "easy": "The capital city is Kingstown."
+    }
+  },
+  {
+    "id": "WSM",
+    "numericCode": "882",
+    "name": "Samoa",
+    "capital": "Apia",
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "currency": "Samoan tālā",
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "flag": "🇼🇸",
+    "coordinates": [
+      -172.33333333,
+      -13.58333333
+    ],
+    "borders": [],
+    "area": 2842,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Polynesia.",
+      "medium": "The local currency is Samoan tālā.",
+      "easy": "The capital city is Apia."
+    }
+  },
+  {
+    "id": "SMR",
+    "numericCode": "674",
+    "name": "San Marino",
+    "capital": "City of San Marino",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Italian"
+    ],
+    "flag": "🇸🇲",
+    "coordinates": [
+      12.41666666,
+      43.76666666
+    ],
+    "borders": [
+      "ITA"
+    ],
+    "area": 61,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is City of San Marino."
+    }
+  },
+  {
+    "id": "STP",
+    "numericCode": "678",
+    "name": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "São Tomé and Príncipe dobra",
+    "languages": [
+      "Portuguese"
+    ],
+    "flag": "🇸🇹",
+    "coordinates": [
+      7,
+      1
+    ],
+    "borders": [],
+    "area": 964,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is São Tomé and Príncipe dobra.",
+      "easy": "The capital city is São Tomé."
+    }
+  },
+  {
+    "id": "SAU",
+    "numericCode": "682",
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Saudi riyal",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇸🇦",
+    "coordinates": [
+      45,
+      25
+    ],
+    "borders": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "area": 2149690,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Saudi riyal.",
+      "easy": "The capital city is Riyadh."
+    }
+  },
+  {
+    "id": "SEN",
+    "numericCode": "686",
+    "name": "Senegal",
+    "capital": "Dakar",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇸🇳",
+    "coordinates": [
+      -14,
+      14
+    ],
+    "borders": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "area": 196722,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Dakar."
+    }
+  },
+  {
+    "id": "SRB",
+    "numericCode": "688",
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "currency": "Serbian dinar",
+    "languages": [
+      "Serbian"
+    ],
+    "flag": "🇷🇸",
+    "coordinates": [
+      21,
+      44
+    ],
+    "borders": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "UNK",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "area": 88361,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southeast Europe.",
+      "medium": "The local currency is Serbian dinar.",
+      "easy": "The capital city is Belgrade."
+    }
+  },
+  {
+    "id": "SYC",
+    "numericCode": "690",
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Seychellois rupee",
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "flag": "🇸🇨",
+    "coordinates": [
+      55.66666666,
+      -4.58333333
+    ],
+    "borders": [],
+    "area": 452,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Seychellois rupee.",
+      "easy": "The capital city is Victoria."
+    }
+  },
+  {
+    "id": "SLE",
+    "numericCode": "694",
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "Sierra Leonean leone",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇸🇱",
+    "coordinates": [
+      -11.5,
+      8.5
+    ],
+    "borders": [
+      "GIN",
+      "LBR"
+    ],
+    "area": 71740,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is Sierra Leonean leone.",
+      "easy": "The capital city is Freetown."
+    }
+  },
+  {
+    "id": "SGP",
+    "numericCode": "702",
+    "name": "Singapore",
+    "capital": "Singapore",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Singapore dollar",
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "flag": "🇸🇬",
+    "coordinates": [
+      103.8,
+      1.36666666
+    ],
+    "borders": [],
+    "area": 710,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Singapore dollar.",
+      "easy": "The capital city is Singapore."
+    }
+  },
+  {
+    "id": "SVK",
+    "numericCode": "703",
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Euro",
+    "languages": [
+      "Slovak"
+    ],
+    "flag": "🇸🇰",
+    "coordinates": [
+      19.5,
+      48.66666666
+    ],
+    "borders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "area": 49037,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Bratislava."
+    }
+  },
+  {
+    "id": "SVN",
+    "numericCode": "705",
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "currency": "Euro",
+    "languages": [
+      "Slovene"
+    ],
+    "flag": "🇸🇮",
+    "coordinates": [
+      14.81666666,
+      46.11666666
+    ],
+    "borders": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ],
+    "area": 20273,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Ljubljana."
+    }
+  },
+  {
+    "id": "SLB",
+    "numericCode": "090",
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "currency": "Solomon Islands dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇸🇧",
+    "coordinates": [
+      159,
+      -8
+    ],
+    "borders": [],
+    "area": 28896,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Melanesia.",
+      "medium": "The local currency is Solomon Islands dollar.",
+      "easy": "The capital city is Honiara."
+    }
+  },
+  {
+    "id": "SOM",
+    "numericCode": "706",
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Somali shilling",
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "flag": "🇸🇴",
+    "coordinates": [
+      49,
+      10
+    ],
+    "borders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "area": 637657,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Somali shilling.",
+      "easy": "The capital city is Mogadishu."
+    }
+  },
+  {
+    "id": "ZAF",
+    "numericCode": "710",
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "currency": "South African rand",
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "flag": "🇿🇦",
+    "coordinates": [
+      24,
+      -29
+    ],
+    "borders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "area": 1221037,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Africa.",
+      "medium": "The local currency is South African rand.",
+      "easy": "The capital city is Pretoria."
+    }
+  },
+  {
+    "id": "KOR",
+    "numericCode": "410",
+    "name": "South Korea",
+    "capital": "Seoul",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "South Korean won",
+    "languages": [
+      "Korean"
+    ],
+    "flag": "🇰🇷",
+    "coordinates": [
+      127.5,
+      37
+    ],
+    "borders": [
+      "PRK"
+    ],
+    "area": 100210,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is South Korean won.",
+      "easy": "The capital city is Seoul."
+    }
+  },
+  {
+    "id": "SSD",
+    "numericCode": "728",
+    "name": "South Sudan",
+    "capital": "Juba",
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "currency": "South Sudanese pound",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇸🇸",
+    "coordinates": [
+      30,
+      7
+    ],
+    "borders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "area": 619745,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Middle Africa.",
+      "medium": "The local currency is South Sudanese pound.",
+      "easy": "The capital city is Juba."
+    }
+  },
+  {
+    "id": "ESP",
+    "numericCode": "724",
+    "name": "Spain",
+    "capital": "Madrid",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇪🇸",
+    "coordinates": [
+      -4,
+      40
+    ],
+    "borders": [
+      "AND",
+      "FRA",
+      "GIB",
+      "PRT",
+      "MAR"
+    ],
+    "area": 505992,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Madrid."
+    }
+  },
+  {
+    "id": "LKA",
+    "numericCode": "144",
+    "name": "Sri Lanka",
+    "capital": "Colombo",
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "currency": "Sri Lankan rupee",
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "flag": "🇱🇰",
+    "coordinates": [
+      81,
+      7
+    ],
+    "borders": [
+      "IND"
+    ],
+    "area": 65610,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Asia.",
+      "medium": "The local currency is Sri Lankan rupee.",
+      "easy": "The capital city is Colombo."
+    }
+  },
+  {
+    "id": "SDN",
+    "numericCode": "729",
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Sudanese pound",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "flag": "🇸🇩",
+    "coordinates": [
+      30,
+      15
+    ],
+    "borders": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "area": 1886068,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Sudanese pound.",
+      "easy": "The capital city is Khartoum."
+    }
+  },
+  {
+    "id": "SUR",
+    "numericCode": "740",
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Surinamese dollar",
+    "languages": [
+      "Dutch"
+    ],
+    "flag": "🇸🇷",
+    "coordinates": [
+      -56,
+      4
+    ],
+    "borders": [
+      "BRA",
+      "GUF",
+      "GUY"
+    ],
+    "area": 163820,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Surinamese dollar.",
+      "easy": "The capital city is Paramaribo."
+    }
+  },
+  {
+    "id": "SWE",
+    "numericCode": "752",
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "Swedish krona",
+    "languages": [
+      "Swedish"
+    ],
+    "flag": "🇸🇪",
+    "coordinates": [
+      15,
+      62
+    ],
+    "borders": [
+      "FIN",
+      "NOR"
+    ],
+    "area": 450295,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is Swedish krona.",
+      "easy": "The capital city is Stockholm."
+    }
+  },
+  {
+    "id": "CHE",
+    "numericCode": "756",
+    "name": "Switzerland",
+    "capital": "Bern",
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "currency": "Swiss franc",
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "flag": "🇨🇭",
+    "coordinates": [
+      8,
+      47
+    ],
+    "borders": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ],
+    "area": 41284,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Europe.",
+      "medium": "The local currency is Swiss franc.",
+      "easy": "The capital city is Bern."
+    }
+  },
+  {
+    "id": "SYR",
+    "numericCode": "760",
+    "name": "Syria",
+    "capital": "Damascus",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Syrian pound",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇸🇾",
+    "coordinates": [
+      38,
+      35
+    ],
+    "borders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "area": 185180,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Syrian pound.",
+      "easy": "The capital city is Damascus."
+    }
+  },
+  {
+    "id": "TWN",
+    "numericCode": "158",
+    "name": "Taiwan",
+    "capital": "Taipei",
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "currency": "New Taiwan dollar",
+    "languages": [
+      "Chinese"
+    ],
+    "flag": "🇹🇼",
+    "coordinates": [
+      121,
+      23.5
+    ],
+    "borders": [],
+    "area": 36193,
+    "landlocked": false,
+    "independent": false,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Asia.",
+      "medium": "The local currency is New Taiwan dollar.",
+      "easy": "The capital city is Taipei."
+    }
+  },
+  {
+    "id": "TJK",
+    "numericCode": "762",
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "currency": "Tajikistani somoni",
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "flag": "🇹🇯",
+    "coordinates": [
+      71,
+      39
+    ],
+    "borders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "area": 143100,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Asia.",
+      "medium": "The local currency is Tajikistani somoni.",
+      "easy": "The capital city is Dushanbe."
+    }
+  },
+  {
+    "id": "TZA",
+    "numericCode": "834",
+    "name": "Tanzania",
+    "capital": "Dodoma",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Tanzanian shilling",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flag": "🇹🇿",
+    "coordinates": [
+      35,
+      -6
+    ],
+    "borders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "area": 945087,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Tanzanian shilling.",
+      "easy": "The capital city is Dodoma."
+    }
+  },
+  {
+    "id": "THA",
+    "numericCode": "764",
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Thai baht",
+    "languages": [
+      "Thai"
+    ],
+    "flag": "🇹🇭",
+    "coordinates": [
+      100,
+      15
+    ],
+    "borders": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ],
+    "area": 513120,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Thai baht.",
+      "easy": "The capital city is Bangkok."
+    }
+  },
+  {
+    "id": "TLS",
+    "numericCode": "626",
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "United States dollar",
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "flag": "🇹🇱",
+    "coordinates": [
+      125.91666666,
+      -8.83333333
+    ],
+    "borders": [
+      "IDN"
+    ],
+    "area": 14874,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is Dili."
+    }
+  },
+  {
+    "id": "TGO",
+    "numericCode": "768",
+    "name": "Togo",
+    "capital": "Lomé",
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "currency": "West African CFA franc",
+    "languages": [
+      "French"
+    ],
+    "flag": "🇹🇬",
+    "coordinates": [
+      1.16666666,
+      8
+    ],
+    "borders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "area": 56785,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Africa.",
+      "medium": "The local currency is West African CFA franc.",
+      "easy": "The capital city is Lomé."
+    }
+  },
+  {
+    "id": "TON",
+    "numericCode": "776",
+    "name": "Tonga",
+    "capital": "Nuku'alofa",
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "currency": "Tongan paʻanga",
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "flag": "🇹🇴",
+    "coordinates": [
+      -175,
+      -20
+    ],
+    "borders": [],
+    "area": 747,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Polynesia.",
+      "medium": "The local currency is Tongan paʻanga.",
+      "easy": "The capital city is Nuku'alofa."
+    }
+  },
+  {
+    "id": "TTO",
+    "numericCode": "780",
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "currency": "Trinidad and Tobago dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇹🇹",
+    "coordinates": [
+      -61,
+      11
+    ],
+    "borders": [],
+    "area": 5130,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Caribbean.",
+      "medium": "The local currency is Trinidad and Tobago dollar.",
+      "easy": "The capital city is Port of Spain."
+    }
+  },
+  {
+    "id": "TUN",
+    "numericCode": "788",
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "currency": "Tunisian dinar",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇹🇳",
+    "coordinates": [
+      9,
+      34
+    ],
+    "borders": [
+      "DZA",
+      "LBY"
+    ],
+    "area": 163610,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Africa.",
+      "medium": "The local currency is Tunisian dinar.",
+      "easy": "The capital city is Tunis."
+    }
+  },
+  {
+    "id": "TUR",
+    "numericCode": "792",
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Turkish lira",
+    "languages": [
+      "Turkish"
+    ],
+    "flag": "🇹🇷",
+    "coordinates": [
+      35,
+      39
+    ],
+    "borders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "area": 783562,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Turkish lira.",
+      "easy": "The capital city is Ankara."
+    }
+  },
+  {
+    "id": "TKM",
+    "numericCode": "795",
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "currency": "Turkmenistan manat",
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "flag": "🇹🇲",
+    "coordinates": [
+      60,
+      40
+    ],
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "area": 488100,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Asia.",
+      "medium": "The local currency is Turkmenistan manat.",
+      "easy": "The capital city is Ashgabat."
+    }
+  },
+  {
+    "id": "TUV",
+    "numericCode": "798",
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "currency": "Australian dollar, Tuvaluan dollar",
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "flag": "🇹🇻",
+    "coordinates": [
+      178,
+      -8
+    ],
+    "borders": [],
+    "area": 26,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Polynesia.",
+      "medium": "The local currency is Australian dollar.",
+      "easy": "The capital city is Funafuti."
+    }
+  },
+  {
+    "id": "UGA",
+    "numericCode": "800",
+    "name": "Uganda",
+    "capital": "Kampala",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Ugandan shilling",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flag": "🇺🇬",
+    "coordinates": [
+      32,
+      1
+    ],
+    "borders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "area": 241550,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Ugandan shilling.",
+      "easy": "The capital city is Kampala."
+    }
+  },
+  {
+    "id": "UKR",
+    "numericCode": "804",
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "currency": "Ukrainian hryvnia",
+    "languages": [
+      "Ukrainian"
+    ],
+    "flag": "🇺🇦",
+    "coordinates": [
+      32,
+      49
+    ],
+    "borders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "area": 603500,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Europe.",
+      "medium": "The local currency is Ukrainian hryvnia.",
+      "easy": "The capital city is Kyiv."
+    }
+  },
+  {
+    "id": "ARE",
+    "numericCode": "784",
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "United Arab Emirates dirham",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇦🇪",
+    "coordinates": [
+      54,
+      24
+    ],
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "area": 83600,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is United Arab Emirates dirham.",
+      "easy": "The capital city is Abu Dhabi."
+    }
+  },
+  {
+    "id": "GBR",
+    "numericCode": "826",
+    "name": "United Kingdom",
+    "capital": "London",
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "currency": "British pound",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇬🇧",
+    "coordinates": [
+      -2,
+      54
+    ],
+    "borders": [
+      "IRL"
+    ],
+    "area": 242900,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Northern Europe.",
+      "medium": "The local currency is British pound.",
+      "easy": "The capital city is London."
+    }
+  },
+  {
+    "id": "USA",
+    "numericCode": "840",
+    "name": "United States",
+    "capital": "Washington D.C.",
+    "continent": "Americas",
+    "subregion": "North America",
+    "currency": "United States dollar",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇺🇸",
+    "coordinates": [
+      -97,
+      38
+    ],
+    "borders": [
+      "CAN",
+      "MEX"
+    ],
+    "area": 9372610,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in North America.",
+      "medium": "The local currency is United States dollar.",
+      "easy": "The capital city is Washington D.C.."
+    }
+  },
+  {
+    "id": "URY",
+    "numericCode": "858",
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Uruguayan peso",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇺🇾",
+    "coordinates": [
+      -56,
+      -33
+    ],
+    "borders": [
+      "ARG",
+      "BRA"
+    ],
+    "area": 181034,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Uruguayan peso.",
+      "easy": "The capital city is Montevideo."
+    }
+  },
+  {
+    "id": "UZB",
+    "numericCode": "860",
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "currency": "Uzbekistani soʻm",
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "flag": "🇺🇿",
+    "coordinates": [
+      64,
+      41
+    ],
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "area": 447400,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Central Asia.",
+      "medium": "The local currency is Uzbekistani soʻm.",
+      "easy": "The capital city is Tashkent."
+    }
+  },
+  {
+    "id": "VUT",
+    "numericCode": "548",
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "currency": "Vanuatu vatu",
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "flag": "🇻🇺",
+    "coordinates": [
+      167,
+      -16
+    ],
+    "borders": [],
+    "area": 12189,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Melanesia.",
+      "medium": "The local currency is Vanuatu vatu.",
+      "easy": "The capital city is Port Vila."
+    }
+  },
+  {
+    "id": "VAT",
+    "numericCode": "336",
+    "name": "Vatican City",
+    "capital": "Vatican City",
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "currency": "Euro",
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "flag": "🇻🇦",
+    "coordinates": [
+      12.45,
+      41.9
+    ],
+    "borders": [
+      "ITA"
+    ],
+    "area": 0.44,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Southern Europe.",
+      "medium": "The local currency is Euro.",
+      "easy": "The capital city is Vatican City."
+    }
+  },
+  {
+    "id": "VEN",
+    "numericCode": "862",
+    "name": "Venezuela",
+    "capital": "Caracas",
+    "continent": "Americas",
+    "subregion": "South America",
+    "currency": "Venezuelan bolívar soberano",
+    "languages": [
+      "Spanish"
+    ],
+    "flag": "🇻🇪",
+    "coordinates": [
+      -66,
+      8
+    ],
+    "borders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "area": 916445,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South America.",
+      "medium": "The local currency is Venezuelan bolívar soberano.",
+      "easy": "The capital city is Caracas."
+    }
+  },
+  {
+    "id": "VNM",
+    "numericCode": "704",
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currency": "Vietnamese đồng",
+    "languages": [
+      "Vietnamese"
+    ],
+    "flag": "🇻🇳",
+    "coordinates": [
+      107.83333333,
+      16.16666666
+    ],
+    "borders": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "area": 331212,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in South-Eastern Asia.",
+      "medium": "The local currency is Vietnamese đồng.",
+      "easy": "The capital city is Hanoi."
+    }
+  },
+  {
+    "id": "YEM",
+    "numericCode": "887",
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "currency": "Yemeni rial",
+    "languages": [
+      "Arabic"
+    ],
+    "flag": "🇾🇪",
+    "coordinates": [
+      48,
+      15
+    ],
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "area": 527968,
+    "landlocked": false,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Western Asia.",
+      "medium": "The local currency is Yemeni rial.",
+      "easy": "The capital city is Sana'a."
+    }
+  },
+  {
+    "id": "ZMB",
+    "numericCode": "894",
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Zambian kwacha",
+    "languages": [
+      "English"
+    ],
+    "flag": "🇿🇲",
+    "coordinates": [
+      30,
+      -15
+    ],
+    "borders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "area": 752612,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Zambian kwacha.",
+      "easy": "The capital city is Lusaka."
+    }
+  },
+  {
+    "id": "ZWE",
+    "numericCode": "716",
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "currency": "Botswana pula, Chinese yuan, Euro, British pound, Indian rupee, Japanese yen, United States dollar, South African rand, Zimbabwe Gold",
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "flag": "🇿🇼",
+    "coordinates": [
+      30,
+      -20
+    ],
+    "borders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "area": 390757,
+    "landlocked": true,
+    "independent": true,
+    "clues": {
+      "hard": "The suspect was spotted in Eastern Africa.",
+      "medium": "The local currency is Botswana pula.",
+      "easy": "The capital city is Harare."
+    }
+  }
+]

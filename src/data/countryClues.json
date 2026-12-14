@@ -1,0 +1,987 @@
+{
+  "AFG": {
+    "hard": "A recovered travel document mentions Kabul.",
+    "medium": "Its flag and government have changed several times, and Kabul is its largest city.",
+    "easy": "A landlocked country west of Pakistan, known for the Hindu Kush mountains."
+  },
+  "ALB": {
+    "hard": "A recovered travel document mentions Tirana.",
+    "medium": "Its red flag features a black double-headed eagle.",
+    "easy": "A Balkan country on the Adriatic Sea, just north of Greece."
+  },
+  "DZA": {
+    "hard": "A recovered travel document mentions Algiers.",
+    "medium": "It lies between Morocco and Tunisia along the coast.",
+    "easy": "Africa's largest country, with a Mediterranean coast and a huge stretch of the Sahara."
+  },
+  "AND": {
+    "hard": "A recovered travel document mentions Andorra la Vella.",
+    "medium": "It is known for ski resorts and shopping in the Pyrenees.",
+    "easy": "A tiny country in the mountains between France and Spain."
+  },
+  "AGO": {
+    "hard": "A recovered travel document mentions Luanda.",
+    "medium": "Its largest city is Luanda and it is a major oil producer.",
+    "easy": "A Portuguese-speaking country on Africa's Atlantic coast, north of Namibia."
+  },
+  "ATG": {
+    "hard": "A recovered travel document mentions Saint John's.",
+    "medium": "Its national flag features a rising sun.",
+    "easy": "A Caribbean country consisting of two main islands east of Saint Kitts and Nevis and north of Guadeloupe."
+  },
+  "ARG": {
+    "hard": "A recovered travel document mentions Buenos Aires.",
+    "medium": "It shares the southern tip of South America with Chile.",
+    "easy": "A South American country famous for tango, Patagonia and footballer Lionel Messi."
+  },
+  "ARM": {
+    "hard": "A recovered travel document mentions Yerevan.",
+    "medium": "Mount Ararat can be seen from its capital.",
+    "easy": "A landlocked country between Turkey and Azerbaijan, famous for its ancient Christian churches."
+  },
+  "AUS": {
+    "hard": "A recovered travel document mentions Canberra.",
+    "medium": "The Sydney Opera House and Great Barrier Reef are here.",
+    "easy": "A huge island continent famous for kangaroos and koalas."
+  },
+  "AUT": {
+    "hard": "A recovered travel document mentions Vienna.",
+    "medium": "Vienna is famous for classical music and palaces.",
+    "easy": "A landlocked European country in the Alps, south of Germany, famous for Mozart."
+  },
+  "AZE": {
+    "hard": "A recovered travel document mentions Baku.",
+    "medium": "Its capital is famous for three skyscrapers shaped like flames.",
+    "easy": "A country on the western shore of the Caspian Sea, north of Iran."
+  },
+  "BHS": {
+    "hard": "A recovered travel document mentions Nassau.",
+    "medium": "Nassau is its capital and many cruise ships visit it.",
+    "easy": "A chain of tropical islands southeast of Florida, famous for clear blue water."
+  },
+  "BHR": {
+    "hard": "A recovered travel document mentions Manama.",
+    "medium": "It hosts a Formula 1 race near Manama.",
+    "easy": "A small island kingdom in the Persian Gulf connected to Saudi Arabia by a bridge."
+  },
+  "BGD": {
+    "hard": "A recovered travel document mentions Dhaka.",
+    "medium": "It shares the Sundarbans mangrove forest with India.",
+    "easy": "A densely populated country almost surrounded by India, famous for its huge river delta."
+  },
+  "BRB": {
+    "hard": "A recovered travel document mentions Bridgetown.",
+    "medium": "Its flag features a black trident on a yellow stripe.",
+    "easy": "A Caribbean island east of Saint Lucia, where singer Rihanna was born."
+  },
+  "BLR": {
+    "hard": "A recovered travel document mentions Minsk.",
+    "medium": "Minsk is its largest city and capital.",
+    "easy": "A landlocked country between Poland and Russia, north of Ukraine."
+  },
+  "BEL": {
+    "hard": "A recovered travel document mentions Brussels.",
+    "medium": "Brussels hosts major European Union institutions.",
+    "easy": "A small European country between France and the Netherlands, famous for waffles and chocolate."
+  },
+  "BLZ": {
+    "hard": "A recovered travel document mentions Belmopan.",
+    "medium": "It is famous for the Great Blue Hole and its barrier reef.",
+    "easy": "An English-speaking Central American country south of Mexico with a Caribbean coast."
+  },
+  "BEN": {
+    "hard": "A recovered travel document mentions Porto-Novo.",
+    "medium": "It was formerly known as Dahomey.",
+    "easy": "A narrow West African country between Togo and Nigeria."
+  },
+  "BTN": {
+    "hard": "A recovered travel document mentions Thimphu.",
+    "medium": "Its flag features a white dragon.",
+    "easy": "A small Himalayan kingdom between India and China, famous for Gross National Happiness."
+  },
+  "BOL": {
+    "hard": "A recovered travel document mentions Sucre.",
+    "medium": "It is home to the enormous Uyuni salt flat.",
+    "easy": "A landlocked South American country between Peru, Brazil, Paraguay, Argentina and Chile."
+  },
+  "BIH": {
+    "hard": "A recovered travel document mentions Sarajevo.",
+    "medium": "Sarajevo hosted the 1984 Winter Olympics.",
+    "easy": "A Balkan country almost surrounded by Croatia on its north and west."
+  },
+  "BWA": {
+    "hard": "A recovered travel document mentions Gaborone.",
+    "medium": "Much of the country lies in the Kalahari Desert.",
+    "easy": "A landlocked country north of South Africa, famous for diamonds and the Okavango Delta."
+  },
+  "BRA": {
+    "hard": "A recovered travel document mentions Brasilia.",
+    "medium": "The Christ the Redeemer statue overlooks Rio de Janeiro.",
+    "easy": "South America's largest country, famous for the Amazon rainforest and football."
+  },
+  "BRN": {
+    "hard": "A recovered travel document mentions Bandar Seri Begawan.",
+    "medium": "It is ruled by a sultan and is known for oil and gas.",
+    "easy": "A tiny wealthy kingdom on the island of Borneo, surrounded on land by Malaysia."
+  },
+  "BGR": {
+    "hard": "A recovered travel document mentions Sofia.",
+    "medium": "Its capital is Sofia and its flag has white, green and red stripes.",
+    "easy": "A Balkan country south of Romania with a Black Sea coast."
+  },
+  "BFA": {
+    "hard": "A recovered travel document mentions Ouagadougou.",
+    "medium": "Its capital is Ouagadougou.",
+    "easy": "A landlocked West African country north of Ghana, formerly called Upper Volta."
+  },
+  "BDI": {
+    "hard": "A recovered travel document mentions Gitega.",
+    "medium": "Bujumbura is its largest city.",
+    "easy": "A small landlocked country south of Rwanda, beside Lake Tanganyika."
+  },
+  "CPV": {
+    "hard": "A recovered travel document mentions Praia.",
+    "medium": "Its capital Praia is on Santiago island.",
+    "easy": "A group of Portuguese-speaking islands off the coast of Senegal."
+  },
+  "KHM": {
+    "hard": "A recovered travel document mentions Phnom Penh.",
+    "medium": "The famous temple appears on its national flag.",
+    "easy": "A Southeast Asian country between Thailand and Vietnam, famous for Angkor Wat."
+  },
+  "CMR": {
+    "hard": "A recovered travel document mentions Yaounde.",
+    "medium": "Both French and English are official languages here.",
+    "easy": "A country on the Gulf of Guinea, between Nigeria and Equatorial Guinea, shaped like a triangle pointing north."
+  },
+  "CAN": {
+    "hard": "A recovered travel document mentions Ottawa.",
+    "medium": "A red maple leaf appears on its flag.",
+    "easy": "The huge country north of the United States, famous for maple syrup and ice hockey."
+  },
+  "CAF": {
+    "hard": "A recovered travel document mentions Bangui.",
+    "medium": "Its capital Bangui sits across a river from the DRC.",
+    "easy": "A landlocked country in the middle of Africa, north of the Democratic Republic of the Congo."
+  },
+  "TCD": {
+    "hard": "A recovered travel document mentions N'Djamena.",
+    "medium": "Its capital is N'Djamena and much of its north is desert.",
+    "easy": "A landlocked country south of Libya, named after a large lake in the Sahel."
+  },
+  "CHL": {
+    "hard": "A recovered travel document mentions Santiago.",
+    "medium": "The Atacama Desert and Easter Island belong to it.",
+    "easy": "A very long, narrow South American country between the Andes and Pacific Ocean."
+  },
+  "CHN": {
+    "hard": "A recovered travel document mentions Beijing.",
+    "medium": "Beijing and Shanghai are two of its biggest cities.",
+    "easy": "A huge East Asian country famous for pandas and the Great Wall."
+  },
+  "COL": {
+    "hard": "A recovered travel document mentions Bogota.",
+    "medium": "It has coastlines on both the Pacific and Caribbean.",
+    "easy": "A South American country northwest of Brazil, famous for coffee and emeralds."
+  },
+  "COM": {
+    "hard": "A recovered travel document mentions Moroni.",
+    "medium": "Its capital Moroni lies on a volcanic island.",
+    "easy": "A small island country between Madagascar and Mozambique."
+  },
+  "COG": {
+    "hard": "A recovered travel document mentions Brazzaville.",
+    "medium": "Its capital is Brazzaville.",
+    "easy": "A country west of the Democratic Republic of the Congo with a capital directly across the river from Kinshasa."
+  },
+  "COD": {
+    "hard": "A recovered travel document mentions Kinshasa.",
+    "medium": "It was formerly called Zaire.",
+    "easy": "A huge Central African country with much of the Congo rainforest and a capital called Kinshasa."
+  },
+  "CRI": {
+    "hard": "A recovered travel document mentions San Jose.",
+    "medium": "It abolished its army in 1948.",
+    "easy": "A Central American country between Nicaragua and Panama, famous for wildlife and rainforests."
+  },
+  "CIV": {
+    "hard": "A recovered travel document mentions Yamoussoukro.",
+    "medium": "Abidjan is its largest city.",
+    "easy": "A West African country west of Ghana, famous for cocoa production and also known as Ivory Coast."
+  },
+  "HRV": {
+    "hard": "A recovered travel document mentions Zagreb.",
+    "medium": "Its football team reached the 2018 World Cup final.",
+    "easy": "A European country with a long Adriatic coast, famous for Dubrovnik and its red-and-white checkerboard."
+  },
+  "CUB": {
+    "hard": "A recovered travel document mentions Havana.",
+    "medium": "Havana is its capital.",
+    "easy": "The largest Caribbean island, south of Florida, famous for cigars and classic cars."
+  },
+  "CYP": {
+    "hard": "A recovered travel document mentions Nicosia.",
+    "medium": "Nicosia is its capital.",
+    "easy": "A Mediterranean island south of Turkey with a divided capital."
+  },
+  "CZE": {
+    "hard": "A recovered travel document mentions Prague.",
+    "medium": "Prague is famous for its old town and Charles Bridge.",
+    "easy": "A landlocked European country between Germany, Poland, Austria and Slovakia."
+  },
+  "DNK": {
+    "hard": "A recovered travel document mentions Copenhagen.",
+    "medium": "Copenhagen is its capital.",
+    "easy": "A Scandinavian country north of Germany, famous for LEGO."
+  },
+  "DJI": {
+    "hard": "A recovered travel document mentions Djibouti.",
+    "medium": "It faces Yemen across a narrow strait.",
+    "easy": "A tiny country between Eritrea and Somalia, near the entrance to the Red Sea."
+  },
+  "DMA": {
+    "hard": "A recovered travel document mentions Roseau.",
+    "medium": "Its flag features a purple-and-green parrot.",
+    "easy": "A mountainous Caribbean island between Guadeloupe and Martinique, famous for rainforests."
+  },
+  "DOM": {
+    "hard": "A recovered travel document mentions Santo Domingo.",
+    "medium": "Punta Cana is a popular beach destination here.",
+    "easy": "A Caribbean country occupying the eastern half of the island it shares with Haiti."
+  },
+  "ECU": {
+    "hard": "A recovered travel document mentions Quito.",
+    "medium": "The Galapagos Islands belong to it.",
+    "easy": "A South American country between Colombia and Peru, crossed by the equator."
+  },
+  "EGY": {
+    "hard": "A recovered travel document mentions Cairo.",
+    "medium": "The Suez Canal connects the Mediterranean and Red Sea here.",
+    "easy": "A North African country famous for pyramids, the Nile and the Sphinx."
+  },
+  "SLV": {
+    "hard": "A recovered travel document mentions San Salvador.",
+    "medium": "It has a Pacific coast but no Caribbean coast.",
+    "easy": "The smallest mainland Central American country, between Guatemala and Honduras."
+  },
+  "GNQ": {
+    "hard": "A recovered travel document mentions Ciudad de la Paz.",
+    "medium": "Its territory includes Bioko island, where Malabo is located.",
+    "easy": "A small African country between Cameroon and Gabon where Spanish is an official language."
+  },
+  "ERI": {
+    "hard": "A recovered travel document mentions Asmara.",
+    "medium": "Its capital Asmara is known for Italian-style buildings.",
+    "easy": "A country north of Ethiopia with a long Red Sea coastline."
+  },
+  "EST": {
+    "hard": "A recovered travel document mentions Tallinn.",
+    "medium": "Tallinn is its capital.",
+    "easy": "The northernmost Baltic country, just south of Finland across the sea."
+  },
+  "SWZ": {
+    "hard": "A recovered travel document mentions Mbabane.",
+    "medium": "Mbabane is one of its two capitals.",
+    "easy": "A small kingdom between South Africa and Mozambique, formerly called Swaziland."
+  },
+  "ETH": {
+    "hard": "A recovered travel document mentions Addis Ababa.",
+    "medium": "Addis Ababa hosts the African Union headquarters.",
+    "easy": "A landlocked East African country famous for coffee and its own calendar."
+  },
+  "FJI": {
+    "hard": "A recovered travel document mentions Suva.",
+    "medium": "Its largest island is Viti Levu and its capital is Suva.",
+    "easy": "A South Pacific island country famous for rugby sevens and tropical resorts."
+  },
+  "FIN": {
+    "hard": "A recovered travel document mentions Helsinki.",
+    "medium": "Its northern region is associated with Santa Claus.",
+    "easy": "A Nordic country between Sweden and Russia, famous for saunas and thousands of lakes."
+  },
+  "FRA": {
+    "hard": "A recovered travel document mentions Paris.",
+    "medium": "Paris is its capital.",
+    "easy": "A Western European country famous for the Eiffel Tower, croissants and the Louvre."
+  },
+  "GAB": {
+    "hard": "A recovered travel document mentions Libreville.",
+    "medium": "The equator crosses it and Libreville is its capital.",
+    "easy": "A forest-covered country on Africa's Atlantic coast, south of Equatorial Guinea."
+  },
+  "GMB": {
+    "hard": "A recovered travel document mentions Banjul.",
+    "medium": "It follows a river of the same name to the Atlantic Ocean.",
+    "easy": "A very narrow West African country almost completely surrounded by Senegal."
+  },
+  "GEO": {
+    "hard": "A recovered travel document mentions Tbilisi.",
+    "medium": "Its white flag has five red crosses.",
+    "easy": "A country on the eastern shore of the Black Sea, south of Russia and north of Turkey and Armenia."
+  },
+  "DEU": {
+    "hard": "A recovered travel document mentions Berlin.",
+    "medium": "Berlin is its capital.",
+    "easy": "A Central European country famous for the Autobahn, Oktoberfest and BMW."
+  },
+  "GHA": {
+    "hard": "A recovered travel document mentions Accra.",
+    "medium": "Its flag features a black star.",
+    "easy": "A West African country between Ivory Coast and Togo, famous for cocoa and gold."
+  },
+  "GRC": {
+    "hard": "A recovered travel document mentions Athens.",
+    "medium": "Santorini and Crete belong to it.",
+    "easy": "A Mediterranean country famous for ancient Athens, the Olympics and white island houses."
+  },
+  "GRD": {
+    "hard": "A recovered travel document mentions Saint George's.",
+    "medium": "It is famous for nutmeg, which appears on its flag.",
+    "easy": "A Caribbean island country north of Trinidad and Tobago, nicknamed the Spice Island."
+  },
+  "GTM": {
+    "hard": "A recovered travel document mentions Guatemala City.",
+    "medium": "Its flag features a green quetzal bird.",
+    "easy": "A Central American country south of Mexico, famous for the Mayan ruins of Tikal."
+  },
+  "GIN": {
+    "hard": "A recovered travel document mentions Conakry.",
+    "medium": "Conakry is its coastal capital.",
+    "easy": "A West African country north of Sierra Leone, famous for large bauxite deposits."
+  },
+  "GNB": {
+    "hard": "A recovered travel document mentions Bissau.",
+    "medium": "Portuguese is its official language and the Bijagos islands lie offshore.",
+    "easy": "A small West African coastal country between Senegal and Guinea."
+  },
+  "GUY": {
+    "hard": "A recovered travel document mentions Georgetown.",
+    "medium": "It is famous for Kaieteur Falls.",
+    "easy": "The only English-speaking country by official language on mainland South America, east of Venezuela."
+  },
+  "HTI": {
+    "hard": "A recovered travel document mentions Port-au-Prince.",
+    "medium": "It became independent from France in 1804.",
+    "easy": "A Caribbean country occupying the western half of the island it shares with the Dominican Republic."
+  },
+  "HND": {
+    "hard": "A recovered travel document mentions Tegucigalpa.",
+    "medium": "The island of Roatan belongs to it.",
+    "easy": "A Central American country between Guatemala and Nicaragua with a long Caribbean coast."
+  },
+  "HUN": {
+    "hard": "A recovered travel document mentions Budapest.",
+    "medium": "The Danube divides its capital into Buda and Pest.",
+    "easy": "A landlocked Central European country famous for paprika and thermal baths."
+  },
+  "ISL": {
+    "hard": "A recovered travel document mentions Reykjavik.",
+    "medium": "Its capital is Reykjavik and it is known for the Blue Lagoon.",
+    "easy": "A North Atlantic island famous for volcanoes, geysers and glaciers."
+  },
+  "IND": {
+    "hard": "A recovered travel document mentions New Delhi.",
+    "medium": "Its capital is New Delhi.",
+    "easy": "A South Asian country famous for the Taj Mahal, Bollywood and cricket."
+  },
+  "IDN": {
+    "hard": "A recovered travel document mentions Jakarta.",
+    "medium": "Komodo dragons are native to several of its islands.",
+    "easy": "A Southeast Asian country made up of thousands of islands, including Bali and Java."
+  },
+  "IRN": {
+    "hard": "A recovered travel document mentions Tehran.",
+    "medium": "Persian is its official language and Tehran is its capital.",
+    "easy": "A Middle Eastern country east of Iraq, formerly known as Persia."
+  },
+  "IRQ": {
+    "hard": "A recovered travel document mentions Baghdad.",
+    "medium": "The Tigris and Euphrates rivers flow through it.",
+    "easy": "A Middle Eastern country between Iran and Syria, home to ancient Mesopotamia."
+  },
+  "IRL": {
+    "hard": "A recovered travel document mentions Dublin.",
+    "medium": "Dublin is its capital.",
+    "easy": "An island country west of Great Britain, famous for shamrocks and Saint Patrick."
+  },
+  "ISR": {
+    "hard": "A recovered travel document mentions Jerusalem.",
+    "medium": "Tel Aviv and the western shore of the Dead Sea are here.",
+    "easy": "A small country on the eastern Mediterranean coast, west of Jordan."
+  },
+  "ITA": {
+    "hard": "A recovered travel document mentions Rome.",
+    "medium": "The Colosseum and Leaning Tower of Pisa are here.",
+    "easy": "A boot-shaped European country famous for pizza, pasta and ancient Rome."
+  },
+  "JAM": {
+    "hard": "A recovered travel document mentions Kingston.",
+    "medium": "Bob Marley was born here.",
+    "easy": "A Caribbean island south of Cuba, famous for reggae and Usain Bolt."
+  },
+  "JPN": {
+    "hard": "A recovered travel document mentions Tokyo.",
+    "medium": "Mount Fuji is its iconic mountain.",
+    "easy": "An East Asian island country famous for anime, sushi and bullet trains."
+  },
+  "JOR": {
+    "hard": "A recovered travel document mentions Amman.",
+    "medium": "Its capital is Amman.",
+    "easy": "A Middle Eastern country east of the Dead Sea, famous for the ancient city of Petra."
+  },
+  "KAZ": {
+    "hard": "A recovered travel document mentions Astana.",
+    "medium": "The Baikonur space launch site is here.",
+    "easy": "The world's largest landlocked country, south of Russia and west of China."
+  },
+  "KEN": {
+    "hard": "A recovered travel document mentions Nairobi.",
+    "medium": "Nairobi is its capital.",
+    "easy": "An East African country famous for Maasai Mara safaris and long-distance runners."
+  },
+  "KIR": {
+    "hard": "A recovered travel document mentions South Tarawa.",
+    "medium": "Its Line Islands are among the first places to welcome the new year.",
+    "easy": "A Pacific island country near the equator, east of Nauru, with islands spread across a huge ocean area."
+  },
+  "KWT": {
+    "hard": "A recovered travel document mentions Kuwait City.",
+    "medium": "Its capital is famous for three distinctive water towers.",
+    "easy": "A small oil-rich country at the northern end of the Persian Gulf, between Iraq and Saudi Arabia."
+  },
+  "KGZ": {
+    "hard": "A recovered travel document mentions Bishkek.",
+    "medium": "Its capital is Bishkek.",
+    "easy": "A mountainous Central Asian country south of Kazakhstan, famous for yurts and Lake Issyk-Kul."
+  },
+  "LAO": {
+    "hard": "A recovered travel document mentions Vientiane.",
+    "medium": "The Mekong River runs along much of its western border.",
+    "easy": "The only landlocked country in Southeast Asia, between Thailand and Vietnam."
+  },
+  "LVA": {
+    "hard": "A recovered travel document mentions Riga.",
+    "medium": "Riga is its capital.",
+    "easy": "The middle of the three Baltic countries, between Estonia and Lithuania."
+  },
+  "LBN": {
+    "hard": "A recovered travel document mentions Beirut.",
+    "medium": "A green cedar tree appears on its flag.",
+    "easy": "A small Mediterranean country north of Israel and west of Syria."
+  },
+  "LSO": {
+    "hard": "A recovered travel document mentions Maseru.",
+    "medium": "Its entire territory is above 1,000 metres in elevation.",
+    "easy": "A small mountainous kingdom completely surrounded by South Africa."
+  },
+  "LBR": {
+    "hard": "A recovered travel document mentions Monrovia.",
+    "medium": "Its capital Monrovia was named after a US president.",
+    "easy": "A West African country south of Sierra Leone with a flag resembling the American flag."
+  },
+  "LBY": {
+    "hard": "A recovered travel document mentions Tripoli.",
+    "medium": "Tripoli is its capital.",
+    "easy": "A North African country between Tunisia and Egypt, mostly covered by the Sahara."
+  },
+  "LIE": {
+    "hard": "A recovered travel document mentions Vaduz.",
+    "medium": "Vaduz is its capital.",
+    "easy": "A tiny landlocked country between Switzerland and Austria."
+  },
+  "LTU": {
+    "hard": "A recovered travel document mentions Vilnius.",
+    "medium": "Vilnius is its capital.",
+    "easy": "The southernmost Baltic country, just north of Poland."
+  },
+  "LUX": {
+    "hard": "A recovered travel document mentions Luxembourg.",
+    "medium": "It is the world's only sovereign grand duchy.",
+    "easy": "A tiny wealthy European country between Belgium, France and Germany."
+  },
+  "MDG": {
+    "hard": "A recovered travel document mentions Antananarivo.",
+    "medium": "It lies across the Mozambique Channel from mainland Africa.",
+    "easy": "A huge island off southeastern Africa, famous for lemurs and baobab trees."
+  },
+  "MWI": {
+    "hard": "A recovered travel document mentions Lilongwe.",
+    "medium": "Lilongwe is its capital.",
+    "easy": "A narrow landlocked country between Zambia, Tanzania and Mozambique, famous for its huge lake."
+  },
+  "MYS": {
+    "hard": "A recovered travel document mentions Kuala Lumpur.",
+    "medium": "The Petronas Twin Towers stand in Kuala Lumpur.",
+    "easy": "A Southeast Asian country split between the Malay Peninsula and Borneo."
+  },
+  "MDV": {
+    "hard": "A recovered travel document mentions Male.",
+    "medium": "Male is its capital.",
+    "easy": "A tropical island country southwest of India, famous for overwater villas and low-lying coral islands."
+  },
+  "MLI": {
+    "hard": "A recovered travel document mentions Bamako.",
+    "medium": "The Niger River flows through its capital Bamako.",
+    "easy": "A landlocked West African country south of Algeria, famous for the historic city of Timbuktu."
+  },
+  "MLT": {
+    "hard": "A recovered travel document mentions Valletta.",
+    "medium": "English and Maltese are its official languages, and people drive on the left.",
+    "easy": "A small island country in the Mediterranean Sea just south of Sicily, Italy."
+  },
+  "MHL": {
+    "hard": "A recovered travel document mentions Majuro.",
+    "medium": "Bikini Atoll is part of this country.",
+    "easy": "A Pacific island country north of Kiribati and east of the Federated States of Micronesia."
+  },
+  "MRT": {
+    "hard": "A recovered travel document mentions Nouakchott.",
+    "medium": "The giant Eye of the Sahara is here.",
+    "easy": "A largely desert country on Africa's Atlantic coast, north of Senegal."
+  },
+  "MUS": {
+    "hard": "A recovered travel document mentions Port Louis.",
+    "medium": "Port Louis is its capital.",
+    "easy": "An Indian Ocean island country east of Madagascar, famous for the extinct dodo bird."
+  },
+  "MEX": {
+    "hard": "A recovered travel document mentions Mexico City.",
+    "medium": "Cancun and Guadalajara are here.",
+    "easy": "A country south of the United States, famous for tacos, mariachi and ancient Mayan pyramids."
+  },
+  "FSM": {
+    "hard": "A recovered travel document mentions Palikir.",
+    "medium": "Its four states are Yap, Chuuk, Pohnpei and Kosrae.",
+    "easy": "A Pacific island federation east of Palau and north of Papua New Guinea."
+  },
+  "MDA": {
+    "hard": "A recovered travel document mentions Chisinau.",
+    "medium": "Chisinau is its capital.",
+    "easy": "A small landlocked European country between Romania and Ukraine, famous for wine."
+  },
+  "MCO": {
+    "hard": "A recovered travel document mentions Monaco.",
+    "medium": "It borders France and the Mediterranean Sea.",
+    "easy": "A tiny country on the French Riviera, famous for Formula 1 and Monte Carlo casinos."
+  },
+  "MNG": {
+    "hard": "A recovered travel document mentions Ulaanbaatar.",
+    "medium": "It is famous for Genghis Khan and the Gobi Desert.",
+    "easy": "A vast landlocked country between Russia and China."
+  },
+  "MNE": {
+    "hard": "A recovered travel document mentions Podgorica.",
+    "medium": "Its capital is Podgorica.",
+    "easy": "A small Balkan country south of Croatia, with an Adriatic coast and the Bay of Kotor."
+  },
+  "MAR": {
+    "hard": "A recovered travel document mentions Rabat.",
+    "medium": "Casablanca is its largest city.",
+    "easy": "A North African country just across the sea from Spain, famous for Marrakech and the Atlas Mountains."
+  },
+  "MOZ": {
+    "hard": "A recovered travel document mentions Maputo.",
+    "medium": "Maputo is its capital.",
+    "easy": "A Portuguese-speaking country on Africa's southeastern coast, opposite Madagascar."
+  },
+  "MMR": {
+    "hard": "A recovered travel document mentions Naypyidaw.",
+    "medium": "Yangon is famous for its giant golden pagoda.",
+    "easy": "A Southeast Asian country between India and Thailand, formerly known as Burma."
+  },
+  "NAM": {
+    "hard": "A recovered travel document mentions Windhoek.",
+    "medium": "Windhoek is its capital.",
+    "easy": "A country north of South Africa on the Atlantic coast, famous for huge desert dunes and the Skeleton Coast."
+  },
+  "NRU": {
+    "hard": "A recovered travel document mentions Yaren district, the seat of government.",
+    "medium": "This island republic was once wealthy from phosphate mining.",
+    "easy": "A tiny Pacific island country northeast of Australia, south of the Marshall Islands and west of Kiribati’s Gilbert Islands."
+  },
+  "NPL": {
+    "hard": "A recovered travel document mentions Kathmandu.",
+    "medium": "Its flag is made of two triangular shapes.",
+    "easy": "A Himalayan country between India and China, home to the southern side of Mount Everest."
+  },
+  "NLD": {
+    "hard": "A recovered travel document mentions Amsterdam.",
+    "medium": "Amsterdam is its capital.",
+    "easy": "A European country west of Germany, famous for windmills, tulips and canals."
+  },
+  "NZL": {
+    "hard": "A recovered travel document mentions Wellington.",
+    "medium": "Its rugby team is called the All Blacks.",
+    "easy": "An island country southeast of Australia, famous for kiwi birds and the Lord of the Rings films."
+  },
+  "NIC": {
+    "hard": "A recovered travel document mentions Managua.",
+    "medium": "It has a huge freshwater lake with sharks historically found in it.",
+    "easy": "The largest Central American country by area, between Honduras and Costa Rica."
+  },
+  "NER": {
+    "hard": "A recovered travel document mentions Niamey.",
+    "medium": "Niamey is its capital.",
+    "easy": "A landlocked West African country directly north of Nigeria, mostly in the Sahara."
+  },
+  "NGA": {
+    "hard": "A recovered travel document mentions Abuja.",
+    "medium": "Lagos is its largest city.",
+    "easy": "Africa's most populous country, famous for Nollywood and Afrobeats."
+  },
+  "PRK": {
+    "hard": "A recovered travel document mentions Pyongyang.",
+    "medium": "Pyongyang is its capital.",
+    "easy": "The country occupying the northern half of the Korean Peninsula, bordering China."
+  },
+  "MKD": {
+    "hard": "A recovered travel document mentions Skopje.",
+    "medium": "It shares Lake Ohrid with Albania.",
+    "easy": "A landlocked Balkan country north of Greece, with a name that includes a compass direction."
+  },
+  "NOR": {
+    "hard": "A recovered travel document mentions Oslo.",
+    "medium": "Oslo is its capital.",
+    "easy": "A Scandinavian country west of Sweden, famous for fjords and the northern lights."
+  },
+  "OMN": {
+    "hard": "A recovered travel document mentions Muscat.",
+    "medium": "Muscat is its capital.",
+    "easy": "A country on the southeastern tip of the Arabian Peninsula, east of Yemen."
+  },
+  "PAK": {
+    "hard": "A recovered travel document mentions Islamabad.",
+    "medium": "K2 lies on its border with China.",
+    "easy": "A South Asian country west of India, home to much of the Indus River valley."
+  },
+  "PLW": {
+    "hard": "A recovered travel document mentions Ngerulmud.",
+    "medium": "It is famous for its Rock Islands and Jellyfish Lake.",
+    "easy": "A small Pacific island country east of the Philippines and north of Indonesia."
+  },
+  "PSE": {
+    "hard": "A recovered travel document mentions Ramallah, the administrative center.",
+    "medium": "Bethlehem and Jericho are in the West Bank.",
+    "easy": "The West Bank and Gaza Strip are the two main territories associated with this destination."
+  },
+  "PAN": {
+    "hard": "A recovered travel document mentions Panama City.",
+    "medium": "Its capital shares its country's name.",
+    "easy": "A narrow country connecting Central and South America, famous for a canal between two oceans."
+  },
+  "PNG": {
+    "hard": "A recovered travel document mentions Port Moresby.",
+    "medium": "It is famous for having more than 800 languages.",
+    "easy": "A country north of Australia occupying the eastern half of New Guinea."
+  },
+  "PRY": {
+    "hard": "A recovered travel document mentions Asuncion.",
+    "medium": "Spanish and Guarani are official languages.",
+    "easy": "A landlocked South American country between Brazil, Argentina and Bolivia."
+  },
+  "PER": {
+    "hard": "A recovered travel document mentions Lima.",
+    "medium": "Lima is its Pacific coastal capital.",
+    "easy": "A South American country famous for Machu Picchu and the Inca Empire."
+  },
+  "PHL": {
+    "hard": "A recovered travel document mentions Manila.",
+    "medium": "Manila is its capital.",
+    "easy": "A Southeast Asian island country east of Vietnam, famous for jeepneys and thousands of islands."
+  },
+  "POL": {
+    "hard": "A recovered travel document mentions Warsaw.",
+    "medium": "Warsaw is its capital.",
+    "easy": "A Central European country east of Germany, famous for pierogi and the city of Krakow."
+  },
+  "PRT": {
+    "hard": "A recovered travel document mentions Lisbon.",
+    "medium": "Cristiano Ronaldo was born here.",
+    "easy": "A European country whose only land border is with Spain."
+  },
+  "QAT": {
+    "hard": "A recovered travel document mentions Doha.",
+    "medium": "Doha is its capital.",
+    "easy": "A small peninsula in the Persian Gulf that hosted the 2022 football World Cup."
+  },
+  "ROU": {
+    "hard": "A recovered travel document mentions Bucharest.",
+    "medium": "Bucharest is its capital.",
+    "easy": "A European country north of Bulgaria, famous for Transylvania and Dracula stories."
+  },
+  "RUS": {
+    "hard": "A recovered travel document mentions Moscow.",
+    "medium": "Moscow is its capital.",
+    "easy": "The world's largest country, stretching across Europe and northern Asia."
+  },
+  "RWA": {
+    "hard": "A recovered travel document mentions Kigali.",
+    "medium": "Kigali is its capital.",
+    "easy": "A small landlocked East African country north of Burundi, nicknamed the Land of a Thousand Hills."
+  },
+  "KNA": {
+    "hard": "A recovered travel document mentions Basseterre.",
+    "medium": "Its larger island is home to Brimstone Hill Fortress.",
+    "easy": "The smallest independent country in the Americas, consisting of two Caribbean islands west of Antigua."
+  },
+  "LCA": {
+    "hard": "A recovered travel document mentions Castries.",
+    "medium": "It is famous for two steep volcanic peaks called the Pitons.",
+    "easy": "A Caribbean island country between Martinique and Saint Vincent."
+  },
+  "VCT": {
+    "hard": "A recovered travel document mentions Kingstown.",
+    "medium": "Kingstown is its capital.",
+    "easy": "A Caribbean country south of Saint Lucia, made up of a main island and a chain of smaller islands."
+  },
+  "WSM": {
+    "hard": "A recovered travel document mentions Apia.",
+    "medium": "Apia is its capital.",
+    "easy": "A Polynesian island country west of American Samoa, famous for traditional tattoos and rugby."
+  },
+  "SMR": {
+    "hard": "A recovered travel document mentions San Marino.",
+    "medium": "It is famous for three towers on Mount Titano.",
+    "easy": "A tiny independent republic completely surrounded by Italy, near the Adriatic coast."
+  },
+  "STP": {
+    "hard": "A recovered travel document mentions Sao Tome.",
+    "medium": "Portuguese is its official language and cocoa is a traditional export.",
+    "easy": "A country made up of two main islands off the west coast of Central Africa, near Gabon."
+  },
+  "SAU": {
+    "hard": "A recovered travel document mentions Riyadh.",
+    "medium": "Riyadh is its capital.",
+    "easy": "The largest country on the Arabian Peninsula, home to Mecca and Medina."
+  },
+  "SEN": {
+    "hard": "A recovered travel document mentions Dakar.",
+    "medium": "Dakar is its capital.",
+    "easy": "A West African country that almost completely surrounds The Gambia."
+  },
+  "SRB": {
+    "hard": "A recovered travel document mentions Belgrade.",
+    "medium": "Belgrade is its capital.",
+    "easy": "A landlocked Balkan country south of Hungary, famous for tennis player Novak Djokovic."
+  },
+  "SYC": {
+    "hard": "A recovered travel document mentions Victoria.",
+    "medium": "Victoria is its capital.",
+    "easy": "An Indian Ocean island country northeast of Madagascar, famous for giant tortoises and granite beaches."
+  },
+  "SLE": {
+    "hard": "A recovered travel document mentions Freetown.",
+    "medium": "Freetown is its capital.",
+    "easy": "A West African country between Guinea and Liberia, famous for diamonds."
+  },
+  "SGP": {
+    "hard": "A recovered travel document mentions Singapore.",
+    "medium": "Marina Bay Sands and the Merlion are famous landmarks.",
+    "easy": "A tiny island city-state at the southern tip of the Malay Peninsula."
+  },
+  "SVK": {
+    "hard": "A recovered travel document mentions Bratislava.",
+    "medium": "Bratislava is its capital.",
+    "easy": "A landlocked European country south of Poland, once united with the Czech Republic."
+  },
+  "SVN": {
+    "hard": "A recovered travel document mentions Ljubljana.",
+    "medium": "Ljubljana is its capital.",
+    "easy": "A small European country between Italy and Croatia, famous for Lake Bled."
+  },
+  "SLB": {
+    "hard": "A recovered travel document mentions Honiara.",
+    "medium": "Honiara is its capital.",
+    "easy": "A Pacific island country east of Papua New Guinea, known for Guadalcanal."
+  },
+  "SOM": {
+    "hard": "A recovered travel document mentions Mogadishu.",
+    "medium": "Mogadishu is its capital.",
+    "easy": "A country on the Horn of Africa with a long coastline, east of Ethiopia."
+  },
+  "ZAF": {
+    "hard": "A recovered travel document mentions Pretoria.",
+    "medium": "It has three capital cities.",
+    "easy": "The country at the southern tip of Africa, famous for Table Mountain and Nelson Mandela."
+  },
+  "KOR": {
+    "hard": "A recovered travel document mentions Seoul.",
+    "medium": "Seoul is its capital.",
+    "easy": "The country occupying the southern half of the Korean Peninsula, famous for K-pop and Samsung."
+  },
+  "SSD": {
+    "hard": "A recovered travel document mentions Juba.",
+    "medium": "Juba is its capital.",
+    "easy": "A landlocked African country that became independent from Sudan in 2011."
+  },
+  "ESP": {
+    "hard": "A recovered travel document mentions Madrid.",
+    "medium": "It shares the Iberian Peninsula with Portugal.",
+    "easy": "A European country famous for flamenco, paella and the cities of Barcelona and Madrid."
+  },
+  "LKA": {
+    "hard": "A recovered travel document mentions Sri Jayawardenepura Kotte.",
+    "medium": "It was formerly known as Ceylon.",
+    "easy": "An island country just south of India, famous for tea and cinnamon."
+  },
+  "SDN": {
+    "hard": "A recovered travel document mentions Khartoum.",
+    "medium": "Khartoum is its capital.",
+    "easy": "A large African country south of Egypt, where the Blue and White Nile meet."
+  },
+  "SUR": {
+    "hard": "A recovered travel document mentions Paramaribo.",
+    "medium": "Paramaribo is its capital.",
+    "easy": "The smallest independent country on mainland South America, east of Guyana, with Dutch as its official language."
+  },
+  "SWE": {
+    "hard": "A recovered travel document mentions Stockholm.",
+    "medium": "Stockholm is its capital.",
+    "easy": "A Scandinavian country between Norway and Finland, famous for IKEA and ABBA."
+  },
+  "CHE": {
+    "hard": "A recovered travel document mentions Bern.",
+    "medium": "The Matterhorn and Geneva are here.",
+    "easy": "A landlocked Alpine country famous for watches, chocolate and neutrality."
+  },
+  "SYR": {
+    "hard": "A recovered travel document mentions Damascus.",
+    "medium": "Damascus is its capital.",
+    "easy": "A Middle Eastern country south of Turkey and west of Iraq."
+  },
+  "TWN": {
+    "hard": "A recovered travel document mentions Taipei.",
+    "medium": "Taipei 101 is its famous skyscraper.",
+    "easy": "An island off the southeastern coast of mainland China, famous for computer chips."
+  },
+  "TJK": {
+    "hard": "A recovered travel document mentions Dushanbe.",
+    "medium": "Dushanbe is its capital.",
+    "easy": "A mountainous Central Asian country north of Afghanistan, famous for the Pamir Mountains."
+  },
+  "TZA": {
+    "hard": "A recovered travel document mentions Dodoma.",
+    "medium": "Dodoma is its capital.",
+    "easy": "An East African country famous for Mount Kilimanjaro, the Serengeti and Zanzibar."
+  },
+  "THA": {
+    "hard": "A recovered travel document mentions Bangkok.",
+    "medium": "Bangkok is its capital.",
+    "easy": "A Southeast Asian country famous for pad Thai, tuk-tuks and tropical beaches."
+  },
+  "TLS": {
+    "hard": "A recovered travel document mentions Dili.",
+    "medium": "Dili is its capital.",
+    "easy": "A small Southeast Asian country occupying the eastern half of Timor island."
+  },
+  "TGO": {
+    "hard": "A recovered travel document mentions Lome.",
+    "medium": "Lome is its coastal capital.",
+    "easy": "A narrow West African country between Ghana and Benin."
+  },
+  "TON": {
+    "hard": "A recovered travel document mentions Nuku'alofa.",
+    "medium": "Its flag is red with a red cross in a white corner.",
+    "easy": "A Polynesian island kingdom southeast of Fiji, famous for rugby."
+  },
+  "TTO": {
+    "hard": "A recovered travel document mentions Port of Spain.",
+    "medium": "The steelpan instrument originated here.",
+    "easy": "A Caribbean country made up of two main islands just off Venezuela."
+  },
+  "TUN": {
+    "hard": "A recovered travel document mentions Tunis.",
+    "medium": "Tunis is its capital.",
+    "easy": "A small North African country between Algeria and Libya, home to ancient Carthage."
+  },
+  "TUR": {
+    "hard": "A recovered travel document mentions Ankara.",
+    "medium": "The Bosphorus separates its European and Asian sides.",
+    "easy": "A country spanning Europe and Asia, famous for Istanbul, kebabs and Cappadocia."
+  },
+  "TKM": {
+    "hard": "A recovered travel document mentions Ashgabat.",
+    "medium": "Ashgabat is known for white marble buildings.",
+    "easy": "A Central Asian country north of Iran, famous for a burning desert gas crater."
+  },
+  "TUV": {
+    "hard": "A recovered travel document mentions Funafuti.",
+    "medium": "It is known for its low-lying coral islands and .tv internet domain.",
+    "easy": "A tiny Pacific island country north of Fiji and south of Kiribati."
+  },
+  "UGA": {
+    "hard": "A recovered travel document mentions Kampala.",
+    "medium": "Kampala is its capital.",
+    "easy": "A landlocked East African country west of Kenya, beside Lake Victoria."
+  },
+  "UKR": {
+    "hard": "A recovered travel document mentions Kyiv.",
+    "medium": "Its flag is blue and yellow.",
+    "easy": "A large Eastern European country north of the Black Sea, famous for wheat and sunflowers."
+  },
+  "ARE": {
+    "hard": "A recovered travel document mentions Abu Dhabi.",
+    "medium": "The Burj Khalifa is here.",
+    "easy": "A federation of seven emirates on the Arabian Peninsula, famous for Dubai."
+  },
+  "GBR": {
+    "hard": "A recovered travel document mentions London.",
+    "medium": "It includes England, Scotland, Wales and Northern Ireland.",
+    "easy": "An island country off mainland Europe, famous for Big Ben, the Beatles and the Premier League."
+  },
+  "USA": {
+    "hard": "A recovered travel document mentions Washington, DC.",
+    "medium": "The Statue of Liberty stands in New York.",
+    "easy": "A North American country between Canada and Mexico, famous for Hollywood and the Grand Canyon."
+  },
+  "URY": {
+    "hard": "A recovered travel document mentions Montevideo.",
+    "medium": "It hosted and won the first football World Cup in 1930.",
+    "easy": "A small South American country between Brazil and Argentina."
+  },
+  "UZB": {
+    "hard": "A recovered travel document mentions Tashkent.",
+    "medium": "Tashkent is its capital.",
+    "easy": "A landlocked Central Asian country south of Kazakhstan, famous for the Silk Road city of Samarkand."
+  },
+  "VUT": {
+    "hard": "A recovered travel document mentions Port Vila.",
+    "medium": "Port Vila is its capital.",
+    "easy": "A Pacific island country west of Fiji, famous for active volcanoes and traditional land diving."
+  },
+  "VAT": {
+    "hard": "A recovered travel document mentions Vatican City.",
+    "medium": "The Pope and St Peter's Basilica are here.",
+    "easy": "The world's smallest country, located entirely inside Rome."
+  },
+  "VEN": {
+    "hard": "A recovered travel document mentions Caracas.",
+    "medium": "Caracas is its capital.",
+    "easy": "A South American country north of Brazil, famous for Angel Falls and huge oil reserves."
+  },
+  "VNM": {
+    "hard": "A recovered travel document mentions Hanoi.",
+    "medium": "Hanoi is its capital.",
+    "easy": "A long Southeast Asian country east of Laos and Cambodia, famous for pho and Ha Long Bay."
+  },
+  "YEM": {
+    "hard": "A recovered travel document mentions Sanaa.",
+    "medium": "The island of Socotra, famous for unusual dragon blood trees, belongs to it.",
+    "easy": "A country at the southern end of the Arabian Peninsula, south of Saudi Arabia."
+  },
+  "ZMB": {
+    "hard": "A recovered travel document mentions Lusaka.",
+    "medium": "Lusaka is its capital.",
+    "easy": "A landlocked African country north of Zimbabwe that shares Victoria Falls with it."
+  },
+  "ZWE": {
+    "hard": "A recovered travel document mentions Harare.",
+    "medium": "It shares Victoria Falls with Zambia.",
+    "easy": "A landlocked African country north of South Africa, famous for the ruins of Great Zimbabwe."
+  },
+  "UNK": {
+    "hard": "A recovered travel document mentions Pristina.",
+    "medium": "Pristina is its capital.",
+    "easy": "A small landlocked Balkan country between Serbia, Albania, Montenegro and North Macedonia."
+  }
+}
